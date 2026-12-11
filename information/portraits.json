@@ -1987,6 +1987,12 @@
             "portrait_panpan_default"
         ]
     },
+    "TEXT_CHA_WI_LIMITED_TWELFTH_6_PERSEPHONE_NAME": {
+        "id": "ILLUST_HERO_PERSEPHONE",
+        "keys": [
+            "portrait_monpersephone_default"
+        ]
+    },
     "TEXT_CHA_WA_LIMITED_COUPLE_6_PIUS_NAME": {
         "id": "ILLUST_HERO_PIUS",
         "keys": [

@@ -147375,17 +147375,17 @@
         "original": true
     },
     "TEXT_BR_LV13_SISTIMER_DESC1": {
-        "text": "受けるダメージが減少(1スタック)\n女神を使用時、スタックが減少",
+        "text": "会心抵抗力が増加(1スタック)\n女神を使用時、加護が解除",
         "version": "7.5.71",
         "original": true
     },
     "TEXT_BR_LV13_SISTIMER_DESC2": {
-        "text": "受けるダメージが減少(2スタック)\n女神を使用時、スタックが減少",
+        "text": "会心抵抗力が増加(2スタック)\n女神を使用時、スタックが減少",
         "version": "7.5.71",
         "original": true
     },
     "TEXT_BR_LV13_SISTIMER_DESC3": {
-        "text": "受けるダメージが減少(3スタック)\n女神を使用時、スタックが減少",
+        "text": "会心抵抗力が増加(3スタック)\n女神を使用時、スタックが減少",
         "version": "7.5.71",
         "original": true
     },
@@ -147504,6 +147504,36 @@
         "version": "7.5.71",
         "original": true
     },
+    "TEXT_BR_MON_SCARECROW_BLOCKRAIN": {
+        "text": "溜めたブロックがすべて落ちます",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_BR_MON_SCARECROW_BLOCKRAIN_NAME": {
+        "text": "ブロック盤ひっくり返し",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_BR_MON_SCARECROW_LV13_TARGET": {
+        "text": "ミサイルに当たった勇者の被ダメージ増加",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_BR_MON_SCARECROW_LV13_TARGET_NAME": {
+        "text": "ターゲット指定",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_BR_MON_SCARECROW_SPIKEWALL": {
+        "text": "棘の障壁が飛んできます",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_BR_MON_SCARECROW_SPIKEWALL_NAME": {
+        "text": "棘の障壁発射",
+        "version": "7.5.71",
+        "original": true
+    },
     "TEXT_BR_MON_WINDWALKER_SHIELD_DESC1": {
         "text": "ダメージ減少、勇者の衝突で破壊",
         "version": "7.5.71",
@@ -147526,6 +147556,11 @@
     },
     "TEXT_BR_ODA_LV13_SKILL7_NAME": {
         "text": "より圧倒的な力の放出",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_BR_SCARECROW_NAME": {
+        "text": "End of Epilogue",
         "version": "7.5.71",
         "original": true
     },
@@ -150106,6 +150141,41 @@
     },
     "TEXT_CHA_WI_LIMITED_TRADE_6_MAMMON_NAME": {
         "text": "貪欲の形状マモン",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_CHA_WI_LIMITED_TWELFTH_4_PERSEPHONE_DESC": {
+        "text": "初代オリンポス議員ペルセポネ。彼女は生まれ持った強い魔力と徳の高い人柄により、皆から尊敬と信頼を集めていた。そんなある日、女神クロノスが彼女を訪ね、マナチウムで作られたリングを託し、それをはめてマナカルの力を抑えてほしいと頼んだ。ペルセポネは自らの力が尽きる日まで喜んで義務を果たすと誓い、リングをはめたまま深い眠りについた。",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_CHA_WI_LIMITED_TWELFTH_4_PERSEPHONE_NAME": {
+        "text": "ペルセポネ",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_CHA_WI_LIMITED_TWELFTH_4_PERSEPHONE_NAME_BASIC": {
+        "text": "ペルセポネ",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_CHA_WI_LIMITED_TWELFTH_5_PERSEPHONE_DESC": {
+        "text": "どれほどの時が流れたのだろうか。長い眠りから目覚めたペルセポネは、焼けつくような渇きとめまいを覚えた。「血を…」どこからか亡霊が囁いた。囁きを追った先には血だまりがあった。鼻先をかすめる血の匂いに、彼女は戦慄した。あまりに長い年月をリングと共に過ごしたせいだろうか、ペルセポネはすでにリングの狂気に囚われていた。ペルセポネは貪るように血だまりの血をすすり始めた。ついに堕落してしまったペルセポネは、さらに多くの血とマナを求めるようになった。そしてそのすべてを収める不滅の肉体を得るため、マナカルの塔へと向かった。",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_CHA_WI_LIMITED_TWELFTH_5_PERSEPHONE_NAME": {
+        "text": "隠遁者の女王ペルセポネ",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_CHA_WI_LIMITED_TWELFTH_6_PERSEPHONE_DESC": {
+        "text": "マナカルとの融合で不滅の肉体を企てたペルセポネは、ついにローマンの議員たちの意志に屈し、崩れ落ちた。リングが破壊され、ようやく狂気から抜け出せたものの、彼女はすでにあまりに多くの命を奪っており、引き返すにはもう遅すぎた。ペルセポネは自らが犯した罪から逃げないと決めた。どれほど時間がかかろうとも、生きてこの罪をすべて償おう。ペルセポネは残りの人生を贖罪のために生きると心に決め、苦難へ向かう旅に出た。",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_CHA_WI_LIMITED_TWELFTH_6_PERSEPHONE_NAME": {
+        "text": "贖罪の巡礼者ペルセポネ",
         "version": "7.5.71",
         "original": true
     },
@@ -153539,6 +153609,11 @@
         "version": "7.5.71",
         "original": true
     },
+    "TEXT_ERROR_PLATFORM_LOGIN": {
+        "text": "商品情報を読み取れません。 アプリをインストールしたプラットフォームでアカウントが正常に連携されているか確認した後、ゲームを再起動してください。",
+        "version": "7.5.71",
+        "original": true
+    },
     "TEXT_ERROR_QUEST_NOADS": {
         "text": "広告機能が有効になっていないため、ご利用できません。",
         "version": "7.5.71",
@@ -155414,6 +155489,21 @@
         "version": "7.5.71",
         "original": true
     },
+    "TEXT_GACHA_SPEECH_CHA_WI_LIMITED_TWELFTH_4_PERSEPHONE": {
+        "text": "…この血色のリングの\n主となることを誓いましょう。",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_GACHA_SPEECH_CHA_WI_LIMITED_TWELFTH_5_PERSEPHONE": {
+        "text": "– –  – – –  · – ·  ·...\n– · · ·  · – · ·  – – –  – – –  – · ·",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_GACHA_SPEECH_CHA_WI_LIMITED_TWELFTH_6_PERSEPHONE": {
+        "text": "私は…私は一体何を…\n何をしてしまったの？",
+        "version": "7.5.71",
+        "original": true
+    },
     "TEXT_GACHA_SPEECH_CHA_WI_UNIQUE_4_PRYDWEN": {
         "text": "にゃ…キラキラ、キレイだにゃ…",
         "version": "7.5.71",
@@ -156555,7 +156645,7 @@
         "original": true
     },
     "TEXT_HELP_EVENT_ROGUELIKE_01_DESC": {
-        "text": "1.狂気の万神殿は14日間開かれ、イベント終了後は7日間の報酬期間が設けられます。報酬期間中は、商店及び報酬の獲得のみ利用できます。\n2.狂気の万神殿には、【一般モード】と【チャレンジモード】があります。チャレンジモードでは獲得する報酬の数量が増加します。\n      - 一般モード：イベントの初回進入時点から初回のステージ20クリア前までであり、ステージクリアするたびに味方に適用されるバフを選択します。\n      - チャレンジモード：20ステージを初回クリアすると、自動的にチャレンジモードに入場されます。ステージをクリアするたびに味方に適用されるバフ/デバフを選びます。\n3.狂気の万神殿のステージ1に進入すると、該当パーティーが固定され、その後初期化前までパーティーの変更はできません。\n4.ステージ戦闘中、死亡した勇者は次のステージで使用できません。ただ、「万神殿コイン」を使って、死亡した勇者を復活させることができます。\n5.各ステージをクリアするたびに「万神殿コイン」と「万神殿ポイント」を獲得することができます。「万神殿コイン」は商店での財貨購入や勇者の復活に使用され、「万神殿ポイント」は各クラスのレベルアップにも使用できます。\n6.狂気の万神殿の勇者は万神殿専用レベルで表示され、レベル0をベースにレベル60、パンMAX、実MAX、超越武器ステータスの能力値を保有します。各クラスのレベルアップの際、該当するクラスの勇者の能力値が一定数値に上がります。このレベルは狂気の万神殿のみで適用されます。\n7.狂気の万神殿は合わせて20のステージが繰り返されます。ステージ進行中、パーティーが全滅したり、ロビーの「最初から」ボタンを押したり、または20ステージをクリアすると、進行中のステージが1階に戻されます。ステージが初期化される場合、現時点まで獲得したバフ/デバフは固定されたパーティーとともに初期化されます。",
+        "text": "1.狂気の万神殿は28日間開かれ、イベント終了後は7日間の報酬期間が設けられます。報酬期間中は、商店及び報酬の獲得のみ利用できます。\n2.狂気の万神殿には、【一般モード】と【チャレンジモード】があります。チャレンジモードでは獲得する報酬の数量が増加します。\n      - 一般モード：イベントの初回進入時点から初回のステージ20クリア前までであり、ステージクリアするたびに味方に適用されるバフを選択します。\n      - チャレンジモード：20ステージを初回クリアすると、自動的にチャレンジモードに入場されます。ステージをクリアするたびに味方に適用されるバフ/デバフを選びます。\n3.狂気の万神殿のステージ1に進入すると、該当パーティーが固定され、その後初期化前までパーティーの変更はできません。\n4.ステージ戦闘中、死亡した勇者は次のステージで使用できません。ただ、「万神殿コイン」を使って、死亡した勇者を復活させることができます。\n5.各ステージをクリアするたびに「万神殿コイン」と「万神殿ポイント」を獲得することができます。「万神殿コイン」は商店での財貨購入や勇者の復活に使用され、「万神殿ポイント」は各クラスのレベルアップにも使用できます。\n6.狂気の万神殿の勇者は万神殿専用レベルで表示され、レベル0をベースにレベル60、パンMAX、実MAX、超越武器ステータスの能力値を保有します。各クラスのレベルアップの際、該当するクラスの勇者の能力値が一定数値に上がります。このレベルは狂気の万神殿のみで適用されます。\n7.狂気の万神殿は合わせて20のステージが繰り返されます。ステージ進行中、パーティーが全滅したり、ロビーの「最初から」ボタンを押したり、または20ステージをクリアすると、進行中のステージが1階に戻されます。ステージが初期化される場合、現時点まで獲得したバフ/デバフは固定されたパーティーとともに初期化されます。",
         "version": "7.5.71",
         "original": true
     },
@@ -159449,6 +159539,76 @@
         "version": "7.5.71",
         "original": true
     },
+    "TEXT_INTERACTION_EASTER_EGG_1260_1": {
+        "text": "私の知る議会は、これほど騒がしくはありませんでした。",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_INTERACTION_EASTER_EGG_1260_2": {
+        "text": "アキレウスがいなかった頃の話だろう。羨ましいな。",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_INTERACTION_EASTER_EGG_1261_1": {
+        "text": "何かあったらすぐ呼んで。稲妻みたいに飛んでくるから。",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_INTERACTION_EASTER_EGG_1261_2": {
+        "text": "はい！ご心配なく、ゼウス様。ペルセポネ様は私がお守りします！",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_INTERACTION_EASTER_EGG_1261_3": {
+        "text": "私を守れという意味ではないように思います。",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_INTERACTION_EASTER_EGG_1262_1": {
+        "text": "あの騒がしい方もご一緒ですか。",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_INTERACTION_EASTER_EGG_1262_2": {
+        "text": "アテナ様のご命令だ。私とて耳が痛む、堪えてくれ。",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_INTERACTION_EASTER_EGG_1262_3": {
+        "text": "そこの二人、静かにしろ！俺様が護衛に集中できないだろうが！",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_INTERACTION_EASTER_EGG_1263_1": {
+        "text": "アヤメです。姉さんが一番好きだった花。",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_INTERACTION_EASTER_EGG_1263_2": {
+        "text": "その名前、覚えておきます。",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_INTERACTION_EASTER_EGG_1264_1": {
+        "text": "鍛錬は一日も欠かさないのですか。",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_INTERACTION_EASTER_EGG_1264_2": {
+        "text": "欠かすと、昔のことを思い出してしまうのでな。",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_INTERACTION_EASTER_EGG_1265_1": {
+        "text": "父上は最期に、何て言ってた？",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_INTERACTION_EASTER_EGG_1265_2": {
+        "text": "…",
+        "version": "7.5.71",
+        "original": true
+    },
     "TEXT_INTERACTION_EASTER_EGG_963_1": {
         "text": "ドンドドド～ン！ドンドド～ン！ドンドン！",
         "version": "7.5.71",
@@ -160804,6 +160964,16 @@
         "version": "7.5.71",
         "original": true
     },
+    "TEXT_MONUMENT_BOSSRUSH_CHAPTER_13_DESC": {
+        "text": "マスターかかしを模して作られた人形",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_MONUMENT_BOSSRUSH_CHAPTER_13_NAME": {
+        "text": "マスターかかしの人形",
+        "version": "7.5.71",
+        "original": true
+    },
     "TEXT_MONUMENT_BOSSSOULRUSHEVENT_ANESIDORA_DESC": {
         "text": "アネシドラが幼いカオティック・アポカリプス・エントを抱っこしている額縁。誰かの妄想なのか、それとも実際にあったことなのかは知るすべがない。",
         "version": "7.5.71",
@@ -161994,6 +162164,11 @@
         "version": "7.5.71",
         "original": true
     },
+    "TEXT_PROFILE_ETC_CHA_WI_LIMITED_TWELFTH_6_PERSEPHONE": {
+        "text": "マナカルの魔力を受け入れてから、その力のせいか老化が止まり、若い女性の肉体のまま百年近く過ごすことができた。マナカルの力から解放された後、鏡を見ていて初めて自分の髪に白髪を見つけ、笑みを隠せなかった。\n\nマナカルに侵食されていた時に犯した悪行に罪悪感を抱いているため、マナカルに関わる習性や行動を断ち切ろうと努力している。しかし今でも血の匂いを嗅ぐと気分が良くなったり怒りが静まったりするため、その習性を完全には断ち切れずにいる。そんな自分にうんざりしながらも、その快楽から抜け出せず自己嫌悪に陥っている。",
+        "version": "7.5.71",
+        "original": true
+    },
     "TEXT_PROFILE_ETC_CHA_WI_UNIQUE_6_PRYDWEN": {
         "text": "一見、手当たり次第に爆弾を作っているように見えるが、実際には自分なりの基準に従って繊細かつ精密に計測し、爆弾の威力を調節している。その繊細さは料理の実力にも影響し、フリードウェンが絶妙な火加減で焼いた陳の焼き鳥は、本場の有名料理店よりも美味しいが、一緒に食べてくれそうな仲間がいないため、いつも一人で食べている。",
         "version": "7.5.71",
@@ -162191,6 +162366,11 @@
     },
     "TEXT_PROFILE_HATES_CHA_WI_LIMITED_TRADE_6_MAMMON": {
         "text": "アニマル同好会、しつこいこと、節約、ゴキブリ、本名",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_PROFILE_HATES_CHA_WI_LIMITED_TWELFTH_6_PERSEPHONE": {
+        "text": "絶え間なく繰り返される亡霊の声、耳鳴り、再びマナカルに侵食される夢、夢から覚めて現実と向き合った時に感じる不安と罪悪感",
         "version": "7.5.71",
         "original": true
     },
@@ -162394,6 +162574,11 @@
         "version": "7.5.71",
         "original": true
     },
+    "TEXT_PROFILE_HOBBY_CHA_WI_LIMITED_TWELFTH_6_PERSEPHONE": {
+        "text": "無意識の中で何にでもなること",
+        "version": "7.5.71",
+        "original": true
+    },
     "TEXT_PROFILE_HOBBY_CHA_WI_UNIQUE_6_PRYDWEN": {
         "text": "自分で作った特製爆弾の威力計算",
         "version": "7.5.71",
@@ -162591,6 +162776,11 @@
     },
     "TEXT_PROFILE_LIKES_CHA_WI_LIMITED_TRADE_6_MAMMON": {
         "text": "金塊、宝石、高価なワイン、甘い言葉、優秀な営業社員、手が早いカードディーラー",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_PROFILE_LIKES_CHA_WI_LIMITED_TWELFTH_6_PERSEPHONE": {
+        "text": "夢を見ない眠り、静かで落ち着いた環境、温かいお茶、血の匂い",
         "version": "7.5.71",
         "original": true
     },
@@ -165195,7 +165385,7 @@
         "original": true
     },
     "TEXT_ROGUELIKE_COIN_DESC": {
-        "text": "戦闘不能になった味方を回復させたり、狂気の万神殿が終了した後、開かれる特別な商店で商品を購入することができる。",
+        "text": "戦闘不能になった味方を回復させたり、狂気の万神殿ショップで商品を購入したりするのに使用される。",
         "version": "7.5.71",
         "original": true
     },
@@ -165806,6 +165996,11 @@
     },
     "TEXT_ROGUELIKE_EVENT_QUEST_20": {
         "text": "一般モード20階クリア",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_ROGUELIKE_EVENT_QUEST_21": {
+        "text": "[デイリー]チャレンジモード5階クリア",
         "version": "7.5.71",
         "original": true
     },
@@ -171500,12 +171695,12 @@
         "original": true
     },
     "TEXT_SKILL_WI_CHOIDEOKPAL_LV2_SUBDESC": {
-        "text": "ブロックスキルを使用する際、最前列の敵の位置に5秒間「俺の若い頃は」を発動します。(再使用待ち時間：6秒)範囲内の敵は0.2秒当たりチェ・ドクパルの攻撃力の250%の魔法ダメージを受けます。「俺の若い頃は」の持続時間が終了すると、範囲内の敵に攻撃力の2000%の魔法ダメージを与えます。該当の攻撃はダメージを代わりに受ける効果を無視します。",
+        "text": "2チェーンのブロックスキルを使用する際、最前列の敵の位置に5秒間「俺の若い頃は」を発動します。(再使用待ち時間：6秒)範囲内の敵は0.2秒当たりチェ・ドクパルの攻撃力の250%の魔法ダメージを受けます。「俺の若い頃は」の持続時間が終了すると、範囲内の敵に攻撃力の2000%の魔法ダメージを与えます。該当の攻撃はダメージを代わりに受ける効果を無視します。",
         "version": "7.5.71",
         "original": true
     },
     "TEXT_SKILL_WI_CHOIDEOKPAL_LV3_SUBDESC": {
-        "text": "ブロックスキルを使用する際、最前列の敵の位置に5秒間「俺の若い頃は」を発動します。(再使用待ち時間：6秒)範囲内の敵は0.2秒当たりチェ・ドクパルの攻撃力の500%の魔法ダメージを受け、魔法抵抗力が50％減少します。「俺の若い頃は」の持続時間が終了すると、範囲内の敵に攻撃力の6000%の魔法ダメージを与えます。該当の攻撃はダメージを代わりに受ける効果を無視します。",
+        "text": "2チェーンのブロックスキルを使用する際、最前列の敵の位置に5秒間「俺の若い頃は」を発動します。(再使用待ち時間：6秒)範囲内の敵は0.2秒当たりチェ・ドクパルの攻撃力の500%の魔法ダメージを受け、魔法抵抗力が50％減少します。「俺の若い頃は」の持続時間が終了すると、範囲内の敵に攻撃力の6000%の魔法ダメージを与えます。該当の攻撃はダメージを代わりに受ける効果を無視します。",
         "version": "7.5.71",
         "original": true
     },
@@ -171661,6 +171856,31 @@
     },
     "TEXT_SKILL_WI_NEBULA_SUBNAME": {
         "text": "ゲネシス",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_SKILL_WI_PERSEPHONE_DESC": {
+        "text": "前方に1.9秒間「渇望の棘」を展開し、0.1秒ごとに範囲内の敵にチェーン数に応じて攻撃力の[10/15/20]%の@魔法ダメージ@を与えます。",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_SKILL_WI_PERSEPHONE_LV2_SUBDESC": {
+        "text": "吸血率が20%増加します。\n「渇望の棘」に当たった敵は5秒間「絡みつく渇き」状態になり、会心抵抗力が30%減少します。",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_SKILL_WI_PERSEPHONE_LV3_SUBDESC": {
+        "text": "吸血率が20%増加します。\n「渇望の棘」に当たった敵は5秒間「絡みつく渇き」状態になり、会心抵抗力が30%減少します。\n気絶効果を受けると「冥界の女王」に変身します。\n冥界の女王：気絶免疫状態になり、「絡みつく渇き」の会心抵抗力減少が70%に高まり、ブロックスキルが「血の剣気」に変更されます。\n血の剣気：「渇望の棘」を展開し、攻撃力の[400/500/600]%の@魔法ダメージ@を5回与えます。",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_SKILL_WI_PERSEPHONE_NAME": {
+        "text": "渇望の棘",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_SKILL_WI_PERSEPHONE_SUBNAME": {
+        "text": "絡みつく渇き",
         "version": "7.5.71",
         "original": true
     },
@@ -186776,6 +186996,36 @@
     },
     "TEXT_WEP_LEGEND_ST_TRADE_MAMMON_6_NAME": {
         "text": "成功の祝杯",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_WEP_LEGEND_ST_TWELFTH_PERSEPHONE_4_DESC": {
+        "text": "(パッシブ強化)「絡みつく渇き」状態の敵が受けるダメージが20%増加します。",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_WEP_LEGEND_ST_TWELFTH_PERSEPHONE_4_NAME": {
+        "text": "血色の記憶",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_WEP_LEGEND_ST_TWELFTH_PERSEPHONE_5_DESC": {
+        "text": "(パッシブ強化)「絡みつく渇き」状態の敵が受けるダメージが20%増加します。",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_WEP_LEGEND_ST_TWELFTH_PERSEPHONE_5_NAME": {
+        "text": "血色の記憶",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_WEP_LEGEND_ST_TWELFTH_PERSEPHONE_6_DESC": {
+        "text": "(パッシブ強化)「絡みつく渇き」状態の敵が受けるダメージが50%増加します。\n(パッシブ追加)「冥界の女王」が気絶効果を受けるたびに「冥界の審判」を発動します。\n冥界の審判：「渇望の棘」を展開し、攻撃力の7750%の魔法ダメージを8回与えます。会心ダメージが500%増加し、会心で命中すると同じダメージをさらに5回与えます。",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_WEP_LEGEND_ST_TWELFTH_PERSEPHONE_6_NAME": {
+        "text": "血色の記憶",
         "version": "7.5.71",
         "original": true
     },
@@ -394835,7 +395085,7 @@
         "original": true
     },
     "TEXT_DIALOGUES_TUTO_EVENT_ROGUELIKE_2_4_01": {
-        "text": "戦闘に勝利する度に、+1の\n万神殿ポイントを獲得することは確認したか？",
+        "text": "戦闘に勝利する度に、+3の\n万神殿ポイントを獲得することは確認したか？",
         "version": "7.5.71",
         "original": true
     },
