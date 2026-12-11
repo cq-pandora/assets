@@ -147375,17 +147375,17 @@
         "original": true
     },
     "TEXT_BR_LV13_SISTIMER_DESC1": {
-        "text": "Damage Reduction (1 Stack)\nProtection buff is removed on Goddess use",
+        "text": "Critical Resistance Increase (1 Stack)\nProtection buff is removed on Goddess use",
         "version": "7.5.71",
         "original": true
     },
     "TEXT_BR_LV13_SISTIMER_DESC2": {
-        "text": "Damage Reduction (2 Stacks)\nStack is reduced on Goddess use",
+        "text": "Critical Resistance Increase (2 Stacks)\nStack is reduced on Goddess use",
         "version": "7.5.71",
         "original": true
     },
     "TEXT_BR_LV13_SISTIMER_DESC3": {
-        "text": "Damage Reduction (3 Stacks)\nStack is reduced on Goddess use",
+        "text": "Critical Resistance Increase (3 Stacks)\nStack is reduced on Goddess use",
         "version": "7.5.71",
         "original": true
     },
@@ -147504,6 +147504,36 @@
         "version": "7.5.71",
         "original": true
     },
+    "TEXT_BR_MON_SCARECROW_BLOCKRAIN": {
+        "text": "All stacked blocks fall off",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_BR_MON_SCARECROW_BLOCKRAIN_NAME": {
+        "text": "Board Flip",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_BR_MON_SCARECROW_LV13_TARGET": {
+        "text": "Heroes hit by missiles take more damage",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_BR_MON_SCARECROW_LV13_TARGET_NAME": {
+        "text": "Target Locked",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_BR_MON_SCARECROW_SPIKEWALL": {
+        "text": "A thorn wall is flying in",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_BR_MON_SCARECROW_SPIKEWALL_NAME": {
+        "text": "Thorn Wall Launch",
+        "version": "7.5.71",
+        "original": true
+    },
     "TEXT_BR_MON_WINDWALKER_SHIELD_DESC1": {
         "text": "Reduces damage. Destroyed upon contact with Hero",
         "version": "7.5.71",
@@ -147526,6 +147556,11 @@
     },
     "TEXT_BR_ODA_LV13_SKILL7_NAME": {
         "text": "Overwhelming Surge of Strength",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_BR_SCARECROW_NAME": {
+        "text": "End of Epilogue",
         "version": "7.5.71",
         "original": true
     },
@@ -150106,6 +150141,41 @@
     },
     "TEXT_CHA_WI_LIMITED_TRADE_6_MAMMON_NAME": {
         "text": "Shape of Greed Mammon",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_CHA_WI_LIMITED_TWELFTH_4_PERSEPHONE_DESC": {
+        "text": "The First Persephone, a senator of Olympus. Thanks to her powerful innate magic and virtuous character, she earned everyone's respect and trust. One day, the Goddess Chronos came to her, entrusted her with a ring made of manatium, and asked her to wear it to suppress the power of Manacar. Persephone swore to gladly fulfill her duty until the day her strength ran out, and fell into a deep sleep with the ring on her finger.",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_CHA_WI_LIMITED_TWELFTH_4_PERSEPHONE_NAME": {
+        "text": "Persephone",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_CHA_WI_LIMITED_TWELFTH_4_PERSEPHONE_NAME_BASIC": {
+        "text": "Persephone",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_CHA_WI_LIMITED_TWELFTH_5_PERSEPHONE_DESC": {
+        "text": "Who knows how much time had passed? Awakening from her long slumber, Persephone felt a burning thirst and dizziness. 'Blood...' a specter whispered from somewhere. Following the whisper, she found a pool of blood. As the smell of blood brushed past her nose, a thrill ran through her. Perhaps because she had spent too many years with the ring, Persephone had already been seized by its madness. She began greedily drinking the blood from the pool. Having fallen into corruption at last, Persephone came to crave more blood and mana. And to obtain an immortal body that could hold it all, she headed for the Tower of Manacar.",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_CHA_WI_LIMITED_TWELFTH_5_PERSEPHONE_NAME": {
+        "text": "Persephone, the Hermit Queen",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_CHA_WI_LIMITED_TWELFTH_6_PERSEPHONE_DESC": {
+        "text": "Persephone, who sought an immortal body through fusion with Manacar, finally collapsed, yielding to the will of the Roman senators. With the ring destroyed, she was at last freed from its madness, but she had already taken too many lives, and it was too late to turn back. Persephone decided not to run from the sins she had committed. However long it might take, she would live to atone for every one of them. Resolving to spend the rest of her life in atonement, Persephone set out on a journey of hardship.",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_CHA_WI_LIMITED_TWELFTH_6_PERSEPHONE_NAME": {
+        "text": "Persephone, the Pilgrim of Atonement",
         "version": "7.5.71",
         "original": true
     },
@@ -153539,6 +153609,11 @@
         "version": "7.5.71",
         "original": true
     },
+    "TEXT_ERROR_PLATFORM_LOGIN": {
+        "text": "Unable to retrieve product information. Please check if your account is properly linked on the platform where the app is installed and restart the game.",
+        "version": "7.5.71",
+        "original": true
+    },
     "TEXT_ERROR_QUEST_NOADS": {
         "text": "Cannot be used because ad function is off.",
         "version": "7.5.71",
@@ -155414,6 +155489,21 @@
         "version": "7.5.71",
         "original": true
     },
+    "TEXT_GACHA_SPEECH_CHA_WI_LIMITED_TWELFTH_4_PERSEPHONE": {
+        "text": "...I swear to become\nthe master of this blood-red ring.",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_GACHA_SPEECH_CHA_WI_LIMITED_TWELFTH_5_PERSEPHONE": {
+        "text": "– –  – – –  · – ·  ·...\n– · · ·  · – · ·  – – –  – – –  – · ·",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_GACHA_SPEECH_CHA_WI_LIMITED_TWELFTH_6_PERSEPHONE": {
+        "text": "What... what have I done...\nWhat have I done?",
+        "version": "7.5.71",
+        "original": true
+    },
     "TEXT_GACHA_SPEECH_CHA_WI_UNIQUE_4_PRYDWEN": {
         "text": "Nyah... shiny... so pretty...",
         "version": "7.5.71",
@@ -156555,7 +156645,7 @@
         "original": true
     },
     "TEXT_HELP_EVENT_ROGUELIKE_01_DESC": {
-        "text": "1. The Mad Pantheon last for a total of 14 days, and the reward period lasts for 7 days after the end of the event. During the reward period, you can only use the store and get your reward.\n2. The Mad Pantheon has two modes, namely [Normal Mode] and [Challenge Mode]. You can acquire more rewards in the Challenge Mode.\n      - Normal Mode: This mode lasts from the initial entrance until clearing the first 20 stages. With every stage cleared, you can select a buff for the ally.\n      - Challenge Mode: This mode automatically starts after clearing the first 20 stages. You can select a buff/debuff for the ally every time you clear a stage.\n3. Your party gets fixed once you enter Stage 1 of the Mad Pantheon, and the party cannot be changed until reset.\n4. Any heroes who die in a battle stage battle cannot be used in the following stage. However, you may use ‘Pantheon Coins’ to revive dead heroes.\n5. You can obtain ‘Pantheon Coins’ and ‘Pantheon Points’ every time you clear a stage. ‘Pantheon Coins’ are used for purchasing store goods and reviving heroes, and ‘Pantheon Points’ are used to perform upgrades per class.\n6. In the Mad Pantheon, the level of a hero is displayed in a Mad Pantheon-specific level. At 0LV, their basic stats default to 60LV, Max Bread, and Max Fruits, and Soulbound Weapons. Upon raising the level of a class, the stats of the corresponding heroes increase by a certain amount. These levels are only applicable in the Mad Pantheon.\n7. The Mad Pantheon consists of 20 stages, which are repeated afterwards. The stage is reset to Floor 1 if your party is wiped out during a stage, you clicked the ‘Start Again’ button in the lobby, or when you clear 20 stages. When the stage is reset, all the buffs/debuffs acquired so far and your fixed party will also be reset.",
+        "text": "1. The Mad Pantheon lasts for a total of 28 days, and the reward period lasts for 7 days after the end of the event. During the reward period, you can only use the store and get your reward.\n2. The Mad Pantheon has two modes, namely [Normal Mode] and [Challenge Mode]. You can acquire more rewards in the Challenge Mode.\n      - Normal Mode: This mode lasts from the initial entrance until clearing the first 20 stages. With every stage cleared, you can select a buff for the ally.\n      - Challenge Mode: This mode automatically starts after clearing the first 20 stages. You can select a buff/debuff for the ally every time you clear a stage.\n3. Your party gets fixed once you enter Stage 1 of the Mad Pantheon, and the party cannot be changed until reset.\n4. Any heroes who die in a stage battle cannot be used in the following stage. However, you may use ‘Pantheon Coins’ to revive dead heroes.\n5. You can obtain ‘Pantheon Coins’ and ‘Pantheon Points’ every time you clear a stage. ‘Pantheon Coins’ are used for purchasing store goods and reviving heroes, and ‘Pantheon Points’ are used to perform upgrades per class.\n6. In the Mad Pantheon, the level of a hero is displayed in a Mad Pantheon-specific level. At 0LV, their basic stats default to 60LV, Max Bread, and Max Fruits, and Soulbound Weapons. Upon raising the level of a class, the stats of the corresponding heroes increase by a certain amount. These levels are only applicable in the Mad Pantheon.\n7. The Mad Pantheon consists of 20 stages, which are repeated afterwards. The stage is reset to Floor 1 if your party is wiped out during a stage, you clicked the ‘Start Again’ button in the lobby, or when you clear 20 stages. When the stage is reset, all the buffs/debuffs acquired so far and your fixed party will also be reset.",
         "version": "7.5.71",
         "original": true
     },
@@ -159449,6 +159539,76 @@
         "version": "7.5.71",
         "original": true
     },
+    "TEXT_INTERACTION_EASTER_EGG_1260_1": {
+        "text": "The Council I knew was never this noisy.",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_INTERACTION_EASTER_EGG_1260_2": {
+        "text": "That must have been before Achilles. I envy you.",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_INTERACTION_EASTER_EGG_1261_1": {
+        "text": "Call me the second anything happens. I'll be there quick as lightning.",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_INTERACTION_EASTER_EGG_1261_2": {
+        "text": "Okay! Don't worry, Zeus. I'll protect Persephone!",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_INTERACTION_EASTER_EGG_1261_3": {
+        "text": "I do not think he meant for you to protect me.",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_INTERACTION_EASTER_EGG_1262_1": {
+        "text": "That loud one is coming too, I take it.",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_INTERACTION_EASTER_EGG_1262_2": {
+        "text": "Lady Athena's orders. My ears hurt too, so bear with it.",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_INTERACTION_EASTER_EGG_1262_3": {
+        "text": "You two, keep it down! How am I supposed to focus on escort duty?!",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_INTERACTION_EASTER_EGG_1263_1": {
+        "text": "It's an iris. It was my sister's favorite flower.",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_INTERACTION_EASTER_EGG_1263_2": {
+        "text": "I will remember its name.",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_INTERACTION_EASTER_EGG_1264_1": {
+        "text": "You never skip a day of training, I see.",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_INTERACTION_EASTER_EGG_1264_2": {
+        "text": "If I skip a day, the past comes back to me.",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_INTERACTION_EASTER_EGG_1265_1": {
+        "text": "What did my father say, at the end?",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_INTERACTION_EASTER_EGG_1265_2": {
+        "text": "...",
+        "version": "7.5.71",
+        "original": true
+    },
     "TEXT_INTERACTION_EASTER_EGG_963_1": {
         "text": "Dum dum dum dum! Dum dum dum! Dum Dum Drrum!",
         "version": "7.5.71",
@@ -160804,6 +160964,16 @@
         "version": "7.5.71",
         "original": true
     },
+    "TEXT_MONUMENT_BOSSRUSH_CHAPTER_13_DESC": {
+        "text": "A doll crafted in the image of the Master Scarecrow",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_MONUMENT_BOSSRUSH_CHAPTER_13_NAME": {
+        "text": "Master Scarecrow Doll",
+        "version": "7.5.71",
+        "original": true
+    },
     "TEXT_MONUMENT_BOSSSOULRUSHEVENT_ANESIDORA_DESC": {
         "text": "A portrait of Anesidora hugging a young Chaotic Apocalypse Ent. Whether it’s a work of imagination, a product of someone’s delusion, or something that actually occurred... no one knows.",
         "version": "7.5.71",
@@ -161994,6 +162164,11 @@
         "version": "7.5.71",
         "original": true
     },
+    "TEXT_PROFILE_ETC_CHA_WI_LIMITED_TWELFTH_6_PERSEPHONE": {
+        "text": "After she accepted Manacar's magic, her aging stopped, perhaps because of that power, and she was able to live in the body of a young woman for nearly a hundred years. After being freed from Manacar's power, she saw a gray hair on her head in the mirror for the first time and couldn't hide her smile.\n\nBecause she feels guilty about the evil deeds she committed while consumed by Manacar, she is trying to break away from the habits and behaviors tied to Manacar. However, the smell of blood still lifts her mood or calms her anger, so she has not been able to break the habit completely. She is sick of herself for it, yet she cannot escape that pleasure and feels self-loathing.",
+        "version": "7.5.71",
+        "original": true
+    },
     "TEXT_PROFILE_ETC_CHA_WI_UNIQUE_6_PRYDWEN": {
         "text": "At a glance, you might assume that Prydwen is just throwing in random ingredients for her bombs. But in actuality, Prydwen is very precise and calculative when crafting her wild creations. Her talent goes beyond just crafting bombs. By cooking with the perfect temperature, Prydwen’s Chen-styled skewered chicken is known to taste better than the ones you can find locally in Chen. But despite her fantastic cooking skills, she often eats alone as she has no real friends.",
         "version": "7.5.71",
@@ -162191,6 +162366,11 @@
     },
     "TEXT_PROFILE_HATES_CHA_WI_LIMITED_TRADE_6_MAMMON": {
         "text": "Animal Loving Adventurer, money-crazy, frugality, cockroach, her real name",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_PROFILE_HATES_CHA_WI_LIMITED_TWELFTH_6_PERSEPHONE": {
+        "text": "The endlessly repeating voices of specters, the ringing in her ears, dreams of being consumed by Manacar again, the anxiety and guilt she feels upon waking from a dream and facing reality",
         "version": "7.5.71",
         "original": true
     },
@@ -162394,6 +162574,11 @@
         "version": "7.5.71",
         "original": true
     },
+    "TEXT_PROFILE_HOBBY_CHA_WI_LIMITED_TWELFTH_6_PERSEPHONE": {
+        "text": "Becoming anything in her subconscious",
+        "version": "7.5.71",
+        "original": true
+    },
     "TEXT_PROFILE_HOBBY_CHA_WI_UNIQUE_6_PRYDWEN": {
         "text": "Measuring the explosion of her hand-crafted bombs",
         "version": "7.5.71",
@@ -162591,6 +162776,11 @@
     },
     "TEXT_PROFILE_LIKES_CHA_WI_LIMITED_TRADE_6_MAMMON": {
         "text": "Gold bars, jewelry, expensive wine, sweet talk, talented salesman, nimble card dealer",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_PROFILE_LIKES_CHA_WI_LIMITED_TWELFTH_6_PERSEPHONE": {
+        "text": "Dreamless sleep, a quiet and comfortable environment, warm tea, the smell of blood",
         "version": "7.5.71",
         "original": true
     },
@@ -165195,7 +165385,7 @@
         "original": true
     },
     "TEXT_ROGUELIKE_COIN_DESC": {
-        "text": "Used to revive incapacitated allies from a battle or purchase items from the special store that opens after the Mad Pantheon is over.",
+        "text": "Used to revive allies incapacitated in battle or to purchase items from the Mad Pantheon Store.",
         "version": "7.5.71",
         "original": true
     },
@@ -165806,6 +165996,11 @@
     },
     "TEXT_ROGUELIKE_EVENT_QUEST_20": {
         "text": "Normal Mode Floor 20 Cleared",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_ROGUELIKE_EVENT_QUEST_21": {
+        "text": "[Daily] Challenge Mode Floor 5 Cleared",
         "version": "7.5.71",
         "original": true
     },
@@ -171500,12 +171695,12 @@
         "original": true
     },
     "TEXT_SKILL_WI_CHOIDEOKPAL_LV2_SUBDESC": {
-        "text": "Upon using a block skill, ‘Back In My Day’ will activate for 5 seconds at the location of the 5 frontmost enemies. (Cooldown: 6 seconds) Enemies within the range of the skill will receive @magical damage@ equal to 250% of Deokpal Choi’s attack power every 0.2 seconds. When the duration of ‘Back In My Day’ is over, enemies within range will receive @magical damage@ equal to 2000% of attack power. This attack ignores enemy effects that take damage in place of their allies.",
+        "text": "Upon using a 2-chain block skill, ‘Back In My Day’ will activate for 5 seconds at the location of the 5 frontmost enemies. (Cooldown: 6 seconds) Enemies within the range of the skill will receive @magical damage@ equal to 250% of Deokpal Choi’s attack power every 0.2 seconds. When the duration of ‘Back In My Day’ is over, enemies within range will receive @magical damage@ equal to 2000% of attack power. This attack ignores enemy effects that take damage in place of their allies.",
         "version": "7.5.71",
         "original": true
     },
     "TEXT_SKILL_WI_CHOIDEOKPAL_LV3_SUBDESC": {
-        "text": "Upon using a block skill, ‘Back In My Day’ will activate for 5 seconds at the location of the 5 frontmost enemies. (Cooldown: 6 seconds) Enemies within the range of the skill will receive @magical damage@ equal to 500% of Deokpal Choi’s attack power every 0.2 seconds, and have their resistance reduced by 50%. When the duration of ‘Back In My Day’ is over, enemies within range will receive @magical damage@ equal to 6000% of attack power. This attack ignores enemy effects that take damage in place of their allies.",
+        "text": "Upon using a 2-chain block skill, ‘Back In My Day’ will activate for 5 seconds at the location of the 5 frontmost enemies. (Cooldown: 6 seconds) Enemies within the range of the skill will receive @magical damage@ equal to 500% of Deokpal Choi’s attack power every 0.2 seconds, and have their resistance reduced by 50%. When the duration of ‘Back In My Day’ is over, enemies within range will receive @magical damage@ equal to 6000% of attack power. This attack ignores enemy effects that take damage in place of their allies.",
         "version": "7.5.71",
         "original": true
     },
@@ -171661,6 +171856,31 @@
     },
     "TEXT_SKILL_WI_NEBULA_SUBNAME": {
         "text": "Genesis",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_SKILL_WI_PERSEPHONE_DESC": {
+        "text": "Spreads ‘Thorns of Craving’ in front for 1.9 seconds, dealing @magical damage@ equal to [10/15/20]% of attack power to enemies within range every 0.1 seconds according to the number of chains.",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_SKILL_WI_PERSEPHONE_LV2_SUBDESC": {
+        "text": "Life steal increases by 20%.\nEnemies hit by ‘Thorns of Craving’ are afflicted with ‘Binding Thirst’ for 5 seconds and have their critical resistance decreased by 30%.",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_SKILL_WI_PERSEPHONE_LV3_SUBDESC": {
+        "text": "Life steal increases by 20%.\nEnemies hit by ‘Thorns of Craving’ are afflicted with ‘Binding Thirst’ for 5 seconds and have their critical resistance decreased by 30%.\nUpon receiving a stun effect, transforms into ‘Queen of the Underworld’.\nQueen of the Underworld: Becomes immune to stuns, raises the critical resistance decrease of ‘Binding Thirst’ to 70%, and changes the block skill to ‘Blood Blade’.\nBlood Blade: Spreads ‘Thorns of Craving’ and deals @magical damage@ equal to [400/500/600]% of attack power 5 times.",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_SKILL_WI_PERSEPHONE_NAME": {
+        "text": "Thorns of Craving",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_SKILL_WI_PERSEPHONE_SUBNAME": {
+        "text": "Binding Thirst",
         "version": "7.5.71",
         "original": true
     },
@@ -186776,6 +186996,36 @@
     },
     "TEXT_WEP_LEGEND_ST_TRADE_MAMMON_6_NAME": {
         "text": "Toast to Success",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_WEP_LEGEND_ST_TWELFTH_PERSEPHONE_4_DESC": {
+        "text": "(Passive Enhanced) Enemies afflicted with ‘Binding Thirst’ receive 20% more damage.",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_WEP_LEGEND_ST_TWELFTH_PERSEPHONE_4_NAME": {
+        "text": "Blood-Red Memory",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_WEP_LEGEND_ST_TWELFTH_PERSEPHONE_5_DESC": {
+        "text": "(Passive Enhanced) Enemies afflicted with ‘Binding Thirst’ receive 20% more damage.",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_WEP_LEGEND_ST_TWELFTH_PERSEPHONE_5_NAME": {
+        "text": "Blood-Red Memory",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_WEP_LEGEND_ST_TWELFTH_PERSEPHONE_6_DESC": {
+        "text": "(Passive Enhanced) Enemies afflicted with ‘Binding Thirst’ receive 50% more damage.\n(Passive Added) Whenever ‘Queen of the Underworld’ receives a stun effect, activates ‘Judgment of the Underworld’.\nJudgment of the Underworld: Spreads ‘Thorns of Craving’ and deals magical damage equal to 7750% of attack power 8 times. Critical damage increases by 500%, and critical hits deal the same damage 5 more times.",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_WEP_LEGEND_ST_TWELFTH_PERSEPHONE_6_NAME": {
+        "text": "Blood-Red Memory",
         "version": "7.5.71",
         "original": true
     },
@@ -394835,7 +395085,7 @@
         "original": true
     },
     "TEXT_DIALOGUES_TUTO_EVENT_ROGUELIKE_2_4_01": {
-        "text": "Did you notice that you acquire +1 Pantheon Point\nevery time you win a battle?",
+        "text": "Did you notice that you acquire +3 Pantheon Points\nevery time you win a battle?",
         "version": "7.5.71",
         "original": true
     },

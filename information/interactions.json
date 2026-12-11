@@ -3910,6 +3910,106 @@
         ]
     },
     {
+        "id": "INTERACTION_EASTER_EGG_1260",
+        "actors": [
+            {
+                "id": "CHA_WI_LIMITED_TWELFTH_6_PERSEPHONE",
+                "text": "TEXT_INTERACTION_EASTER_EGG_1260_1",
+                "imageKey": "wi_limited_twelfth_6_persephone"
+            },
+            {
+                "id": "CHA_PA_6_14",
+                "text": "TEXT_INTERACTION_EASTER_EGG_1260_2",
+                "imageKey": "pa_6_14"
+            }
+        ]
+    },
+    {
+        "id": "INTERACTION_EASTER_EGG_1261",
+        "actors": [
+            {
+                "id": "CHA_PR_6_33",
+                "text": "TEXT_INTERACTION_EASTER_EGG_1261_1",
+                "imageKey": "pr_6_33"
+            },
+            {
+                "id": "CHA_PR_6_35",
+                "text": "TEXT_INTERACTION_EASTER_EGG_1261_2",
+                "imageKey": "pr_6_35"
+            },
+            {
+                "id": "CHA_WI_LIMITED_TWELFTH_6_PERSEPHONE",
+                "text": "TEXT_INTERACTION_EASTER_EGG_1261_3",
+                "imageKey": "wi_limited_twelfth_6_persephone"
+            }
+        ]
+    },
+    {
+        "id": "INTERACTION_EASTER_EGG_1262",
+        "actors": [
+            {
+                "id": "CHA_WI_LIMITED_TWELFTH_6_PERSEPHONE",
+                "text": "TEXT_INTERACTION_EASTER_EGG_1262_1",
+                "imageKey": "wi_limited_twelfth_6_persephone"
+            },
+            {
+                "id": "CHA_PA_6_13",
+                "text": "TEXT_INTERACTION_EASTER_EGG_1262_2",
+                "imageKey": "pa_6_13"
+            },
+            {
+                "id": "CHA_PA_6_3",
+                "text": "TEXT_INTERACTION_EASTER_EGG_1262_3",
+                "imageKey": "pa_6_3"
+            }
+        ]
+    },
+    {
+        "id": "INTERACTION_EASTER_EGG_1263",
+        "actors": [
+            {
+                "id": "CHA_WI_6_35",
+                "text": "TEXT_INTERACTION_EASTER_EGG_1263_1",
+                "imageKey": "wi_6_35"
+            },
+            {
+                "id": "CHA_WI_LIMITED_TWELFTH_6_PERSEPHONE",
+                "text": "TEXT_INTERACTION_EASTER_EGG_1263_2",
+                "imageKey": "wi_limited_twelfth_6_persephone"
+            }
+        ]
+    },
+    {
+        "id": "INTERACTION_EASTER_EGG_1264",
+        "actors": [
+            {
+                "id": "CHA_WI_LIMITED_TWELFTH_6_PERSEPHONE",
+                "text": "TEXT_INTERACTION_EASTER_EGG_1264_1",
+                "imageKey": "wi_limited_twelfth_6_persephone"
+            },
+            {
+                "id": "CHA_WA_6_32",
+                "text": "TEXT_INTERACTION_EASTER_EGG_1264_2",
+                "imageKey": "wa_6_32"
+            }
+        ]
+    },
+    {
+        "id": "INTERACTION_EASTER_EGG_1265",
+        "actors": [
+            {
+                "id": "CHA_WA_6_33",
+                "text": "TEXT_INTERACTION_EASTER_EGG_1265_1",
+                "imageKey": "wa_6_33"
+            },
+            {
+                "id": "CHA_WI_LIMITED_TWELFTH_6_PERSEPHONE",
+                "text": "TEXT_INTERACTION_EASTER_EGG_1265_2",
+                "imageKey": "wi_limited_twelfth_6_persephone"
+            }
+        ]
+    },
+    {
         "id": "INTERACTION_EASTER_EGG_127",
         "actors": [
             {

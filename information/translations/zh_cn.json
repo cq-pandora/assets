@@ -147375,17 +147375,17 @@
         "original": true
     },
     "TEXT_BR_LV13_SISTIMER_DESC1": {
-        "text": "承伤降低（1层叠加）\n使用女神时解除庇佑",
+        "text": "暴击抵抗增加（1层叠加）\n使用女神时解除庇佑",
         "version": "7.5.71",
         "original": true
     },
     "TEXT_BR_LV13_SISTIMER_DESC2": {
-        "text": "承伤降低（2层叠加）\n使用女神时将降低叠加层数",
+        "text": "暴击抵抗增加（2层叠加）\n使用女神时将降低叠加层数",
         "version": "7.5.71",
         "original": true
     },
     "TEXT_BR_LV13_SISTIMER_DESC3": {
-        "text": "承伤降低（3层叠加）\n使用女神时将降低叠加层数",
+        "text": "暴击抵抗增加（3层叠加）\n使用女神时将降低叠加层数",
         "version": "7.5.71",
         "original": true
     },
@@ -147504,6 +147504,36 @@
         "version": "7.5.71",
         "original": true
     },
+    "TEXT_BR_MON_SCARECROW_BLOCKRAIN": {
+        "text": "积攒的方块全部掉落",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_BR_MON_SCARECROW_BLOCKRAIN_NAME": {
+        "text": "掀翻方块盘",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_BR_MON_SCARECROW_LV13_TARGET": {
+        "text": "被导弹击中的勇士承受伤害增加",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_BR_MON_SCARECROW_LV13_TARGET_NAME": {
+        "text": "锁定目标",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_BR_MON_SCARECROW_SPIKEWALL": {
+        "text": "刺墙飞过来了",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_BR_MON_SCARECROW_SPIKEWALL_NAME": {
+        "text": "刺墙发射",
+        "version": "7.5.71",
+        "original": true
+    },
     "TEXT_BR_MON_WINDWALKER_SHIELD_DESC1": {
         "text": "伤害减少、撞击勇士破坏",
         "version": "7.5.71",
@@ -147526,6 +147556,11 @@
     },
     "TEXT_BR_ODA_LV13_SKILL7_NAME": {
         "text": "爆发超碾压之力",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_BR_SCARECROW_NAME": {
+        "text": "终章尽头",
         "version": "7.5.71",
         "original": true
     },
@@ -150106,6 +150141,41 @@
     },
     "TEXT_CHA_WI_LIMITED_TRADE_6_MAMMON_NAME": {
         "text": "贪婪的形象 马蒙",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_CHA_WI_LIMITED_TWELFTH_4_PERSEPHONE_DESC": {
+        "text": "初代奥林匹斯议员珀耳塞福涅。她凭借与生俱来的强大魔力与崇高的品德，受到所有人的尊敬与信赖。某一天，女神库洛诺斯找到她，将一枚用魔铁制成的戒指托付给她，请她戴上戒指压制玛娜卡尔的力量。珀耳塞福涅发誓在力量耗尽之日前都会甘愿履行义务，戴着戒指陷入了沉睡。",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_CHA_WI_LIMITED_TWELFTH_4_PERSEPHONE_NAME": {
+        "text": "珀耳塞福涅",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_CHA_WI_LIMITED_TWELFTH_4_PERSEPHONE_NAME_BASIC": {
+        "text": "珀耳塞福涅",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_CHA_WI_LIMITED_TWELFTH_5_PERSEPHONE_DESC": {
+        "text": "不知过了多久，从漫长沉睡中醒来的珀耳塞福涅感到一阵灼烧般的口渴与眩晕。“血……”不知何处传来亡灵的低语。循着低语而去，那里有一滩血泊。血腥味掠过鼻尖，她不禁战栗。或许是与戒指相伴太久，珀耳塞福涅早已被戒指的疯狂所吞噬。她开始不顾一切地吸食血泊中的血水。最终堕落的珀耳塞福涅渴望得到更多的鲜血与魔力。为了得到能容纳这一切的不朽肉体，她走向了玛娜卡尔之塔。",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_CHA_WI_LIMITED_TWELFTH_5_PERSEPHONE_NAME": {
+        "text": "隐士女王珀耳塞福涅",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_CHA_WI_LIMITED_TWELFTH_6_PERSEPHONE_DESC": {
+        "text": "企图与玛娜卡尔融合以获得不朽肉体的珀耳塞福涅，最终屈服于罗曼议员们的意志而倒下。戒指被摧毁，她终于摆脱了疯狂，但她早已犯下太多杀戮，想要挽回为时已晚。珀耳塞福涅决定不再逃避自己犯下的罪。无论要花多少时间，她都要活下去，偿还所有的罪孽。珀耳塞福涅下定决心用余生来赎罪，踏上了迎向苦难的旅程。",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_CHA_WI_LIMITED_TWELFTH_6_PERSEPHONE_NAME": {
+        "text": "赎罪的朝圣者珀耳塞福涅",
         "version": "7.5.71",
         "original": true
     },
@@ -153539,6 +153609,11 @@
         "version": "7.5.71",
         "original": true
     },
+    "TEXT_ERROR_PLATFORM_LOGIN": {
+        "text": "无法获取商品信息。请于下载游戏的应用程序商店确认账号是否正常完成绑定后，再次启动游戏。",
+        "version": "7.5.71",
+        "original": true
+    },
     "TEXT_ERROR_QUEST_NOADS": {
         "text": "广告功能未激活，无法使用。",
         "version": "7.5.71",
@@ -155414,6 +155489,21 @@
         "version": "7.5.71",
         "original": true
     },
+    "TEXT_GACHA_SPEECH_CHA_WI_LIMITED_TWELFTH_4_PERSEPHONE": {
+        "text": "……我发誓\n成为这枚血色戒指的主人。",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_GACHA_SPEECH_CHA_WI_LIMITED_TWELFTH_5_PERSEPHONE": {
+        "text": "– –  – – –  · – ·  ·...\n– · · ·  · – · ·  – – –  – – –  – · ·",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_GACHA_SPEECH_CHA_WI_LIMITED_TWELFTH_6_PERSEPHONE": {
+        "text": "我……我到底做了什么……\n我究竟做了什么？",
+        "version": "7.5.71",
+        "original": true
+    },
     "TEXT_GACHA_SPEECH_CHA_WI_UNIQUE_4_PRYDWEN": {
         "text": "喵喵喵……一闪一闪……太美了喵……",
         "version": "7.5.71",
@@ -156555,7 +156645,7 @@
         "original": true
     },
     "TEXT_HELP_EVENT_ROGUELIKE_01_DESC": {
-        "text": "1.疯狂万神殿共进行14天，活动结束后给予7天奖励期间。奖励期间，只能使用商店及获得奖励。\n2.疯狂万神殿分为[普通模式]和[挑战模式]。在挑战模式下，奖励获得数量增加。\n      - 普通模式：从最初进入活动开始到通过前20关，每次通关时，选择应用于我方的BUFF。\n      - 挑战模式：通关前20关后，将自动进入挑战模式。每次通关时，选择应用于我方的BUFF/DEBUFF。\n3.进入疯狂万神殿第1关时，对应的队伍将被固定，之后在重置之前队伍不可更改。\n4.在关卡战斗中死亡的勇士在下一关将不可用。但可使用“万神殿金币”复活死亡的勇士。\n5.每次通关时，都可获得“万神殿金币”和“万神殿积分”。“万神殿金币”用于商店财货和勇士复活，“万神殿积分”可按类别实现等级提升。\n6.疯狂万神殿勇士以万神殿专用等级表示，0级标准具有60LV、面包MAX、果实MAX、超越武器Stat的能力值。按类别提升等级时，相应类别勇士的能力值会提升一定数值。该等级仅适用于疯狂万神殿。\n7.疯狂万神殿共20关，重复进行。关卡进行中队伍全军覆没，或者按大厅中“从头开始”按钮，或者要通关20关时，进行中的关卡将重置为第1层。关卡重置时，截至当前获得的BUFF/DEBUFF和固定队伍将一同被重置。",
+        "text": "1.疯狂万神殿共进行28天，活动结束后给予7天奖励期间。奖励期间，只能使用商店及获得奖励。\n2.疯狂万神殿分为[普通模式]和[挑战模式]。在挑战模式下，奖励获得数量增加。\n      - 普通模式：从最初进入活动开始到通过前20关，每次通关时，选择应用于我方的BUFF。\n      - 挑战模式：通关前20关后，将自动进入挑战模式。每次通关时，选择应用于我方的BUFF/DEBUFF。\n3.进入疯狂万神殿第1关时，对应的队伍将被固定，之后在重置之前队伍不可更改。\n4.在关卡战斗中死亡的勇士在下一关将不可用。但可使用“万神殿金币”复活死亡的勇士。\n5.每次通关时，都可获得“万神殿金币”和“万神殿积分”。“万神殿金币”用于商店财货和勇士复活，“万神殿积分”可按类别实现等级提升。\n6.疯狂万神殿勇士以万神殿专用等级表示，0级标准具有60LV、面包MAX、果实MAX、精淬武器Stat的能力值。按类别提升等级时，相应类别勇士的能力值会提升一定数值。该等级仅适用于疯狂万神殿。\n7.疯狂万神殿共20关，重复进行。关卡进行中队伍全军覆没，或者按大厅中“从头开始”按钮，或者要通关20关时，进行中的关卡将重置为第1层。关卡重置时，截至当前获得的BUFF/DEBUFF和固定队伍将一同被重置。",
         "version": "7.5.71",
         "original": true
     },
@@ -159449,6 +159539,76 @@
         "version": "7.5.71",
         "original": true
     },
+    "TEXT_INTERACTION_EASTER_EGG_1260_1": {
+        "text": "我记忆中的议会，可没有这般喧闹。",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_INTERACTION_EASTER_EGG_1260_2": {
+        "text": "那时候还没有阿基里斯吧。真羡慕。",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_INTERACTION_EASTER_EGG_1261_1": {
+        "text": "有什么事就马上叫我。我会闪电般赶到。",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_INTERACTION_EASTER_EGG_1261_2": {
+        "text": "好的！请放心，宙斯大人。我会保护好珀耳塞福涅大人的！",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_INTERACTION_EASTER_EGG_1261_3": {
+        "text": "他的意思，恐怕不是要你保护我。",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_INTERACTION_EASTER_EGG_1262_1": {
+        "text": "那位吵闹的人也要同行吗。",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_INTERACTION_EASTER_EGG_1262_2": {
+        "text": "这是雅典娜大人的命令。我耳朵也疼，请忍一忍吧。",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_INTERACTION_EASTER_EGG_1262_3": {
+        "text": "那边两个，给我安静点！害本大爷没法专心护卫了！",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_INTERACTION_EASTER_EGG_1263_1": {
+        "text": "是鸢尾花。姐姐从前最喜欢的花。",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_INTERACTION_EASTER_EGG_1263_2": {
+        "text": "这个名字，我会记住的。",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_INTERACTION_EASTER_EGG_1264_1": {
+        "text": "您每日锻炼，从不间断啊。",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_INTERACTION_EASTER_EGG_1264_2": {
+        "text": "一旦间断，就会想起往事。",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_INTERACTION_EASTER_EGG_1265_1": {
+        "text": "我父亲最后说了什么？",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_INTERACTION_EASTER_EGG_1265_2": {
+        "text": "…",
+        "version": "7.5.71",
+        "original": true
+    },
     "TEXT_INTERACTION_EASTER_EGG_963_1": {
         "text": "咚~咚咚咚咚~",
         "version": "7.5.71",
@@ -160804,6 +160964,16 @@
         "version": "7.5.71",
         "original": true
     },
+    "TEXT_MONUMENT_BOSSRUSH_CHAPTER_13_DESC": {
+        "text": "大师稻草人仿真公仔",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_MONUMENT_BOSSRUSH_CHAPTER_13_NAME": {
+        "text": "大师稻草人公仔",
+        "version": "7.5.71",
+        "original": true
+    },
     "TEXT_MONUMENT_BOSSSOULRUSHEVENT_ANESIDORA_DESC": {
         "text": "肖像画中的安妮斯朵拉怀抱着年幼的混沌的启示之路。这究竟是经过某人的幻想而绘制成的画作，还是真实发生过的事实，对此我们不得而知。",
         "version": "7.5.71",
@@ -161994,6 +162164,11 @@
         "version": "7.5.71",
         "original": true
     },
+    "TEXT_PROFILE_ETC_CHA_WI_LIMITED_TWELFTH_6_PERSEPHONE": {
+        "text": "自从接受玛娜卡尔的魔力后，或许是那股力量的缘故，她停止了衰老，以年轻女性的身体度过了近百年。从玛娜卡尔的力量中解脱后，她照镜子时第一次看到自己头上长出的白发，忍不住露出了微笑。\n\n由于对被玛娜卡尔侵蚀时犯下的恶行怀有罪恶感，她一直努力断绝与玛娜卡尔相关的习性和行为。然而闻到血腥味时，她依然会心情变好或怒气平息，因此始终无法彻底戒除这一习性。她对这样的自己感到厌烦，却又无法摆脱那份快感，因而深感自责。",
+        "version": "7.5.71",
+        "original": true
+    },
     "TEXT_PROFILE_ETC_CHA_WI_UNIQUE_6_PRYDWEN": {
         "text": "在制造爆炸时，她看似只是在随意乱扔炸弹，但出人意料的是，她每一次都会根据自己的标准，通过非常细致且精密的计算来调节炸弹的威力。如此一丝不苟的性格同样也体现在厨艺上，经过恰到好处的火候精心烤制出的陈式鸡肉串甚至比本地的美食店更加美味。但可惜普瑞文身边没有能够共进美食的同事，所以常常一个人独自享用美味。",
         "version": "7.5.71",
@@ -162191,6 +162366,11 @@
     },
     "TEXT_PROFILE_HATES_CHA_WI_LIMITED_TRADE_6_MAMMON": {
         "text": "动物同好会，脏兮兮，节约，蟑螂，自己的本名",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_PROFILE_HATES_CHA_WI_LIMITED_TWELFTH_6_PERSEPHONE": {
+        "text": "无休止重复的亡灵之声、耳鸣、再次被玛娜卡尔侵蚀的梦、从梦中醒来面对现实时感到的不安与罪恶感",
         "version": "7.5.71",
         "original": true
     },
@@ -162394,6 +162574,11 @@
         "version": "7.5.71",
         "original": true
     },
+    "TEXT_PROFILE_HOBBY_CHA_WI_LIMITED_TWELFTH_6_PERSEPHONE": {
+        "text": "在潜意识中化身为任何事物",
+        "version": "7.5.71",
+        "original": true
+    },
     "TEXT_PROFILE_HOBBY_CHA_WI_UNIQUE_6_PRYDWEN": {
         "text": "计算自制特制炸弹的威力",
         "version": "7.5.71",
@@ -162591,6 +162776,11 @@
     },
     "TEXT_PROFILE_LIKES_CHA_WI_LIMITED_TRADE_6_MAMMON": {
         "text": "金条、宝石、昂贵的葡萄酒、甜言蜜语、手段高明的营销人员、快速发卡的庄家",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_PROFILE_LIKES_CHA_WI_LIMITED_TWELFTH_6_PERSEPHONE": {
+        "text": "无梦的睡眠、安静舒适的环境、热茶、血腥味",
         "version": "7.5.71",
         "original": true
     },
@@ -165195,7 +165385,7 @@
         "original": true
     },
     "TEXT_ROGUELIKE_COIN_DESC": {
-        "text": "用于恢复失去战斗能力的我方，或用于疯狂万神殿结束后在开放的特殊商店购买物品。",
+        "text": "用于恢复失去战斗能力的我方，或用于在疯狂万神殿商店购买物品。",
         "version": "7.5.71",
         "original": true
     },
@@ -165806,6 +165996,11 @@
     },
     "TEXT_ROGUELIKE_EVENT_QUEST_20": {
         "text": "普通模式通关20层",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_ROGUELIKE_EVENT_QUEST_21": {
+        "text": "[每日] 挑战模式通关5层",
         "version": "7.5.71",
         "original": true
     },
@@ -171500,12 +171695,12 @@
         "original": true
     },
     "TEXT_SKILL_WI_CHOIDEOKPAL_LV2_SUBDESC": {
-        "text": "使用方块技能时，向最前排的敌方发动持续5秒的\"曾几何时\"。(冷却时间: 6秒)范围内的敌方每0.2秒内受到崔德八攻击力250%等值的魔法伤害。\"曾几何时\"持续时间结束后，向范围内的敌方造成攻击力2000%等值的魔法伤害。该攻击队友无法代替承受。",
+        "text": "使用2消方块技能时，向最前排的敌方发动持续5秒的\"曾几何时\"。(冷却时间: 6秒)范围内的敌方每0.2秒内受到崔德八攻击力250%等值的魔法伤害。\"曾几何时\"持续时间结束后，向范围内的敌方造成攻击力2000%等值的魔法伤害。该攻击队友无法代替承受。",
         "version": "7.5.71",
         "original": true
     },
     "TEXT_SKILL_WI_CHOIDEOKPAL_LV3_SUBDESC": {
-        "text": "使用方块技能时，向最前排的敌方发动持续5秒的\"曾几何时\"。(冷却时间: 6秒)范围内的敌方每0.2秒内受到崔德八攻击力500%等值的魔法伤害，并降低其50%魔法防御。\"曾几何时\"持续时间结束后，向范围内的敌方造成攻击力6000%等值的魔法伤害。该攻击队友无法代替承受。",
+        "text": "使用2消方块技能时，向最前排的敌方发动持续5秒的\"曾几何时\"。(冷却时间: 6秒)范围内的敌方每0.2秒内受到崔德八攻击力500%等值的魔法伤害，并降低其50%魔法防御。\"曾几何时\"持续时间结束后，向范围内的敌方造成攻击力6000%等值的魔法伤害。该攻击队友无法代替承受。",
         "version": "7.5.71",
         "original": true
     },
@@ -171661,6 +171856,31 @@
     },
     "TEXT_SKILL_WI_NEBULA_SUBNAME": {
         "text": "起源",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_SKILL_WI_PERSEPHONE_DESC": {
+        "text": "在前方展开“渴望之刺”，持续1.9秒，根据连消数每0.1秒对范围内的敌人造成攻击力[10/15/20]%等值的@魔法伤害@。",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_SKILL_WI_PERSEPHONE_LV2_SUBDESC": {
+        "text": "吸血率增加20%。\n被“渴望之刺”击中的敌人陷入持续5秒的“缠缚之渴”，暴击抵抗力减少30%。",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_SKILL_WI_PERSEPHONE_LV3_SUBDESC": {
+        "text": "吸血率增加20%。\n被“渴望之刺”击中的敌人陷入持续5秒的“缠缚之渴”，暴击抵抗力减少30%。\n受到晕眩效果时，变身为“冥界女王”。\n冥界女王：进入免疫晕眩状态，“缠缚之渴”的暴击抵抗力减少效果提高至70%，方块技能变更为“鲜血剑气”。\n鲜血剑气：展开“渴望之刺”，造成5次攻击力[400/500/600]%等值的@魔法伤害@。",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_SKILL_WI_PERSEPHONE_NAME": {
+        "text": "渴望之刺",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_SKILL_WI_PERSEPHONE_SUBNAME": {
+        "text": "缠缚之渴",
         "version": "7.5.71",
         "original": true
     },
@@ -186776,6 +186996,36 @@
     },
     "TEXT_WEP_LEGEND_ST_TRADE_MAMMON_6_NAME": {
         "text": "成功的祝酒",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_WEP_LEGEND_ST_TWELFTH_PERSEPHONE_4_DESC": {
+        "text": "（被动强化）陷入“缠缚之渴”的敌人受到的伤害增加20%。",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_WEP_LEGEND_ST_TWELFTH_PERSEPHONE_4_NAME": {
+        "text": "血色记忆",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_WEP_LEGEND_ST_TWELFTH_PERSEPHONE_5_DESC": {
+        "text": "（被动强化）陷入“缠缚之渴”的敌人受到的伤害增加20%。",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_WEP_LEGEND_ST_TWELFTH_PERSEPHONE_5_NAME": {
+        "text": "血色记忆",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_WEP_LEGEND_ST_TWELFTH_PERSEPHONE_6_DESC": {
+        "text": "（被动强化）陷入“缠缚之渴”的敌人受到的伤害增加50%。\n（被动追加）“冥界女王”每次受到晕眩效果时，发动“冥界审判”。\n冥界审判：展开“渴望之刺”，造成8次攻击力7750%等值的魔法伤害。暴击伤害增加500%，暴击命中时再造成5次相同伤害。",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_WEP_LEGEND_ST_TWELFTH_PERSEPHONE_6_NAME": {
+        "text": "血色记忆",
         "version": "7.5.71",
         "original": true
     },
@@ -394835,7 +395085,7 @@
         "original": true
     },
     "TEXT_DIALOGUES_TUTO_EVENT_ROGUELIKE_2_4_01": {
-        "text": "战斗胜利时获得+1的\n万神殿积分您查看了吗？",
+        "text": "战斗胜利时获得+3的\n万神殿积分您查看了吗？",
         "version": "7.5.71",
         "original": true
     },

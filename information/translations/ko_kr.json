@@ -147375,17 +147375,17 @@
         "original": true
     },
     "TEXT_BR_LV13_SISTIMER_DESC1": {
-        "text": "받는 피해 감소 (1스택)\n여신 사용 시 가호 해제",
+        "text": "치명타 저항력 증가 (1스택)\n여신 사용 시 가호 해제",
         "version": "7.5.71",
         "original": true
     },
     "TEXT_BR_LV13_SISTIMER_DESC2": {
-        "text": "받는 피해 감소 (2스택)\n여신 사용 시 스택 감소",
+        "text": "치명타 저항력 증가 (2스택)\n여신 사용 시 스택 감소",
         "version": "7.5.71",
         "original": true
     },
     "TEXT_BR_LV13_SISTIMER_DESC3": {
-        "text": "받는 피해 감소 (3스택)\n여신 사용 시 스택 감소",
+        "text": "치명타 저항력 증가 (3스택)\n여신 사용 시 스택 감소",
         "version": "7.5.71",
         "original": true
     },
@@ -147504,6 +147504,36 @@
         "version": "7.5.71",
         "original": true
     },
+    "TEXT_BR_MON_SCARECROW_BLOCKRAIN": {
+        "text": "쌓아 둔 블록이 모두 떨어집니다",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_BR_MON_SCARECROW_BLOCKRAIN_NAME": {
+        "text": "블록판 뒤엎기",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_BR_MON_SCARECROW_LV13_TARGET": {
+        "text": "미사일에 맞은 용사의 받는 피해 증가",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_BR_MON_SCARECROW_LV13_TARGET_NAME": {
+        "text": "표적 지정",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_BR_MON_SCARECROW_SPIKEWALL": {
+        "text": "가시벽이 날아옵니다",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_BR_MON_SCARECROW_SPIKEWALL_NAME": {
+        "text": "가시벽 발사",
+        "version": "7.5.71",
+        "original": true
+    },
     "TEXT_BR_MON_WINDWALKER_SHIELD_DESC1": {
         "text": "피해 감소. 용사 충돌로 파괴",
         "version": "7.5.71",
@@ -147526,6 +147556,11 @@
     },
     "TEXT_BR_ODA_LV13_SKILL7_NAME": {
         "text": "더 압도적인 힘의 분출",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_BR_SCARECROW_NAME": {
+        "text": "End of Epilogue",
         "version": "7.5.71",
         "original": true
     },
@@ -150106,6 +150141,41 @@
     },
     "TEXT_CHA_WI_LIMITED_TRADE_6_MAMMON_NAME": {
         "text": "탐욕의 형상 마몬",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_CHA_WI_LIMITED_TWELFTH_4_PERSEPHONE_DESC": {
+        "text": "초대 올림푸스 의원 페르세포네. 그녀는 타고난 강한 마력과 덕망 높은 성품 덕에 모두의 존경과 신뢰를 받았다. 그러던 어느 날, 여신 크로노스가 그녀를 찾아와 마나티움으로 만든 반지를 맡기면서, 그것을 끼고 마나카르의 힘을 억제해달라는 부탁을 하였다. 페르세포네는 자신의 힘이 다하는 날까지 기꺼이 의무를 다할 것을 맹세하고 반지를 낀 채 깊은 잠에 빠져들었다.",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_CHA_WI_LIMITED_TWELFTH_4_PERSEPHONE_NAME": {
+        "text": "페르세포네",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_CHA_WI_LIMITED_TWELFTH_4_PERSEPHONE_NAME_BASIC": {
+        "text": "페르세포네",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_CHA_WI_LIMITED_TWELFTH_5_PERSEPHONE_DESC": {
+        "text": "시간이 얼마나 흘렀을까, 기나긴 잠에서 깨어난 페르세포네는 타는듯한 갈증과 어지러움을 느꼈다. '피...' 어디선가 망령이 속삭였다. 속삭임을 따라간 곳엔 피 웅덩이가 있었다. 코끝에 스치는 피비린내, 그녀는 전율을 느꼈다. 너무 오랜 세월을 반지와 함께해서였을까, 페르세포네는 이미 반지의 광기에 사로잡혀 있었다. 페르세포네는 닥치는 대로 웅덩이의 핏물을 빨아들이기 시작했다. 결국 타락해버리고 만 페르세포네는 더 많은 피와 마나를 원하게 되었다. 그리고 그 모든 것을 담을 불멸의 육체를 얻기 위해, 마나카르의 탑으로 향했다.",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_CHA_WI_LIMITED_TWELFTH_5_PERSEPHONE_NAME": {
+        "text": "은둔자의 여왕 페르세포네",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_CHA_WI_LIMITED_TWELFTH_6_PERSEPHONE_DESC": {
+        "text": "마나카르와의 융합으로 불멸의 육체를 꾀한 페르세포네는, 결국 로만 의원들의 의지에 굴하여 무너지고 말았다. 반지가 파괴되어 드디어 광기에서 벗어날 수 있었지만, 그녀는 이미 너무 많은 살생을 저지른 후였고 다시 돌이키기엔 너무 늦어있었다. 페르세포네는 자신이 저지른 죄로부터 도망치지 않기로 하였다. 시간이 얼마나 걸리든 살아서 이 모든 죄를 다 갚으리라. 페르세포네는 자신의 남은 삶을 속죄를 위해 살겠다고 마음먹으며 고난을 향한 여정을 떠났다.",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_CHA_WI_LIMITED_TWELFTH_6_PERSEPHONE_NAME": {
+        "text": "속죄의 순례자 페르세포네",
         "version": "7.5.71",
         "original": true
     },
@@ -153539,6 +153609,11 @@
         "version": "7.5.71",
         "original": true
     },
+    "TEXT_ERROR_PLATFORM_LOGIN": {
+        "text": "상품 정보를 가져올 수 없습니다. 앱을 설치한 플랫폼의 로그인 상태를 확인해 주세요.",
+        "version": "7.5.71",
+        "original": true
+    },
     "TEXT_ERROR_QUEST_NOADS": {
         "text": "광고 기능이 활성화 되지 않아 사용할 수 없습니다.",
         "version": "7.5.71",
@@ -155414,6 +155489,21 @@
         "version": "7.5.71",
         "original": true
     },
+    "TEXT_GACHA_SPEECH_CHA_WI_LIMITED_TWELFTH_4_PERSEPHONE": {
+        "text": "...이 핏빛 반지의\n주인이 될 것을 맹세하죠.",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_GACHA_SPEECH_CHA_WI_LIMITED_TWELFTH_5_PERSEPHONE": {
+        "text": "– –  – – –  · – ·  ·...\n– · · ·  · – · ·  – – –  – – –  – · ·",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_GACHA_SPEECH_CHA_WI_LIMITED_TWELFTH_6_PERSEPHONE": {
+        "text": "내가... 내가 대체 무슨 짓을...\n무슨 짓을 한 거지?",
+        "version": "7.5.71",
+        "original": true
+    },
     "TEXT_GACHA_SPEECH_CHA_WI_UNIQUE_4_PRYDWEN": {
         "text": "냐냐냐... 반짝반짝... 이쁘다냐.",
         "version": "7.5.71",
@@ -156555,7 +156645,7 @@
         "original": true
     },
     "TEXT_HELP_EVENT_ROGUELIKE_01_DESC": {
-        "text": "1. 광기의 만신전은 총 14일간 진행되며, 이벤트 종료 후 7일간 보상 기간이 주어집니다. 보상 기간에는 상점 이용 및 보상 획득만 가능합니다.\n2. 광기의 만신전은 [일반 모드]와 [도전 모드]로 나누어집니다. 도전 모드에선 보상 획득 수량이 증가합니다.\n      - 일반 모드: 이벤트 최초 진입 시점부터 최초 20스테이지 클리어 전까지로, 스테이지를 클리어할 때마다 아군에게 적용될 버프를 선택합니다.\n      - 도전 모드: 최초 20스테이지 클리어 이후 자동으로 도전 모드에 진입합니다. 스테이지를 클리어할 때마다 아군에게 적용될 버프/디버프를 선택합니다.\n3. 광기의 만신전 1스테이지 진입 시 해당 파티가 고정되며, 이후 초기화 전까지 파티 변경이 불가능합니다.\n4. 스테이지 전투 중 사망한 용사는 다음 스테이지에서 사용 불가능합니다. 단, '만신전 코인'을 이용해 사망한 용사를 부활시킬 수 있습니다.\n5. 각 스테이지를 클리어할 때마다 '만신전 코인'과 '만신전 포인트'를 획득할 수 있습니다. '만신전 코인'은 상점 재화와 용사 부활에 사용되며, '만신전 포인트'로는 각 클래스 별 레벨업이 가능합니다.\n6. 광기의 만신전 용사는 만신전 전용 레벨로 표시되며, 0레벨 기준 60LV, 빵 MAX, 열매 MAX, 초월 무기 스탯의 능력치를 가집니다. 각 클래스 레벨업 시 해당하는 클래스 용사들의 능력치가 일정 수치 올라갑니다. 해당 레벨은 광기의 만신전에서만 적용됩니다.\n7. 광기의 만신전은 총 20스테이지가 반복적으로 진행됩니다. 스테이지 진행중 파티가 전멸하거나, 로비의 '처음부터' 버튼을 누르거나, 20스테이지를 클리어할 경우 진행 중이 스테이지가 1층으로 초기화 됩니다. 스테이지가 초기화 시 현재까지 획득한 버프/디버프와 고정된 파티가 함께 초기화 됩니다.",
+        "text": "1. 광기의 만신전은 총 28일간 진행되며, 이벤트 종료 후 7일간 보상 기간이 주어집니다. 보상 기간에는 상점 이용 및 보상 획득만 가능합니다.\n2. 광기의 만신전은 [일반 모드]와 [도전 모드]로 나누어집니다. 도전 모드에선 보상 획득 수량이 증가합니다.\n      - 일반 모드: 이벤트 최초 진입 시점부터 최초 20스테이지 클리어 전까지로, 스테이지를 클리어할 때마다 아군에게 적용될 버프를 선택합니다.\n      - 도전 모드: 최초 20스테이지 클리어 이후 자동으로 도전 모드에 진입합니다. 스테이지를 클리어할 때마다 아군에게 적용될 버프/디버프를 선택합니다.\n3. 광기의 만신전 1스테이지 진입 시 해당 파티가 고정되며, 이후 초기화 전까지 파티 변경이 불가능합니다.\n4. 스테이지 전투 중 사망한 용사는 다음 스테이지에서 사용 불가능합니다. 단, '만신전 코인'을 이용해 사망한 용사를 부활시킬 수 있습니다.\n5. 각 스테이지를 클리어할 때마다 '만신전 코인'과 '만신전 포인트'를 획득할 수 있습니다. '만신전 코인'은 상점 재화와 용사 부활에 사용되며, '만신전 포인트'로는 각 클래스 별 레벨업이 가능합니다.\n6. 광기의 만신전 용사는 만신전 전용 레벨로 표시되며, 0레벨 기준 60LV, 빵 MAX, 열매 MAX, 초월 무기 스탯의 능력치를 가집니다. 각 클래스 레벨업 시 해당하는 클래스 용사들의 능력치가 일정 수치 올라갑니다. 해당 레벨은 광기의 만신전에서만 적용됩니다.\n7. 광기의 만신전은 총 20스테이지가 반복적으로 진행됩니다. 스테이지 진행중 파티가 전멸하거나, 로비의 '처음부터' 버튼을 누르거나, 20스테이지를 클리어할 경우 진행 중이 스테이지가 1층으로 초기화 됩니다. 스테이지가 초기화 시 현재까지 획득한 버프/디버프와 고정된 파티가 함께 초기화 됩니다.",
         "version": "7.5.71",
         "original": true
     },
@@ -159449,6 +159539,76 @@
         "version": "7.5.71",
         "original": true
     },
+    "TEXT_INTERACTION_EASTER_EGG_1260_1": {
+        "text": "제가 알던 의회는 이리 소란스럽지 않았습니다.",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_INTERACTION_EASTER_EGG_1260_2": {
+        "text": "아킬레우스가 없던 시절이었겠지. 부럽군.",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_INTERACTION_EASTER_EGG_1261_1": {
+        "text": "무슨 일 생기면 바로 불러. 번개같이 올 테니까.",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_INTERACTION_EASTER_EGG_1261_2": {
+        "text": "네! 걱정 마세요, 제우스 님. 페르세포네 님은 제가 지켜드릴게요!",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_INTERACTION_EASTER_EGG_1261_3": {
+        "text": "저를 지키라는 말은 아닌 듯합니다.",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_INTERACTION_EASTER_EGG_1262_1": {
+        "text": "저 요란한 이도 함께 갑니까.",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_INTERACTION_EASTER_EGG_1262_2": {
+        "text": "아테나 님의 명이오. 내 귀도 아프니 참으시오.",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_INTERACTION_EASTER_EGG_1262_3": {
+        "text": "거기 둘, 조용히 좀 해라! 이 몸이 경호에 집중을 못 하겠잖아!",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_INTERACTION_EASTER_EGG_1263_1": {
+        "text": "붓꽃이에요. 언니가 제일 좋아하던 꽃.",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_INTERACTION_EASTER_EGG_1263_2": {
+        "text": "이름을 외워 두겠습니다.",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_INTERACTION_EASTER_EGG_1264_1": {
+        "text": "단련은 하루도 안 거르십니까.",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_INTERACTION_EASTER_EGG_1264_2": {
+        "text": "거르면 옛 생각이 나서 말이오.",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_INTERACTION_EASTER_EGG_1265_1": {
+        "text": "아버지가 마지막에 뭐라고 했어?",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_INTERACTION_EASTER_EGG_1265_2": {
+        "text": "...",
+        "version": "7.5.71",
+        "original": true
+    },
     "TEXT_INTERACTION_EASTER_EGG_963_1": {
         "text": "두둥둥둥~! 두둥둥~! 두둥탁!",
         "version": "7.5.71",
@@ -160804,6 +160964,16 @@
         "version": "7.5.71",
         "original": true
     },
+    "TEXT_MONUMENT_BOSSRUSH_CHAPTER_13_DESC": {
+        "text": "마스터 허수아비를 본 떠 만든 인형",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_MONUMENT_BOSSRUSH_CHAPTER_13_NAME": {
+        "text": "마스터 허수아비 인형",
+        "version": "7.5.71",
+        "original": true
+    },
     "TEXT_MONUMENT_BOSSSOULRUSHEVENT_ANESIDORA_DESC": {
         "text": "아네시도라가 어린 카오틱 아포칼립스 엔트를 안고 있는 모습이 그려져있는 초상화. 누군가의 망상으로 그려진 상상화일지, 실제로 있었던 일일지 알 수 없는 사실이다.",
         "version": "7.5.71",
@@ -161994,6 +162164,11 @@
         "version": "7.5.71",
         "original": true
     },
+    "TEXT_PROFILE_ETC_CHA_WI_LIMITED_TWELFTH_6_PERSEPHONE": {
+        "text": "마나카르의 마력을 받아들이면서부터 그 힘 때문인지 노화가 멈추며 젊은 여성의 육체로 백 년 가까이 지낼 수 있었다. 마나카르의 힘으로부터 해방된 이후, 거울을 보다가 처음으로 자신의 머리에 난 새치를 보고 미소를 감출 수 없었다.\n\n마나카르에 잠식되었을 때 저지른 악행에 죄책감을 가지고 있기에, 마나카르 관련 습성과 행동을 끊어내려고 노력하고 있다. 그러나 여전히 피 냄새를 맡으면 기분이 좋아지거나 분노한 마음이 진정되어 그 습성을 완전히 끊어내지 못하고 있다. 스스로 그런 자신의 모습에 진절머리가 나면서도 그 쾌락을 벗어나지 못해 자괴감을 느끼고 있다.",
+        "version": "7.5.71",
+        "original": true
+    },
     "TEXT_PROFILE_ETC_CHA_WI_UNIQUE_6_PRYDWEN": {
         "text": "폭탄을 제조할 때 아무거나 막 때려 붓는 듯한 인상이지만, 의외로 자신만의 기준에 따라 아주 세심하고 정밀한 계량을 통해 폭탄의 위력을 조절한다. 그런 성미가 요리 실력에도 드러나서, 프리드웬이 절묘한 불 조절로 구운 첸 식 닭꼬치는 본토의 맛집보다 맛이 좋다. 하지만 그걸 같이 먹을 만큼 친한 직장동료가 없기 때문에 항상 혼자 먹는다고.",
         "version": "7.5.71",
@@ -162191,6 +162366,11 @@
     },
     "TEXT_PROFILE_HATES_CHA_WI_LIMITED_TRADE_6_MAMMON": {
         "text": "동사모, 구질구질함, 절약, 바퀴벌레, 자신의 본명",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_PROFILE_HATES_CHA_WI_LIMITED_TWELFTH_6_PERSEPHONE": {
+        "text": "끊임없이 되풀이되는 망령의 목소리, 이명, 다시 마나카르에 잠식되는 꿈, 꿈에서 깨어나 현실을 마주했을 때 느껴지는 불안과 죄책감",
         "version": "7.5.71",
         "original": true
     },
@@ -162394,6 +162574,11 @@
         "version": "7.5.71",
         "original": true
     },
+    "TEXT_PROFILE_HOBBY_CHA_WI_LIMITED_TWELFTH_6_PERSEPHONE": {
+        "text": "무의식 속에서 무엇이든 되기",
+        "version": "7.5.71",
+        "original": true
+    },
     "TEXT_PROFILE_HOBBY_CHA_WI_UNIQUE_6_PRYDWEN": {
         "text": "자기가 만든 특제 폭탄의 위력 계산",
         "version": "7.5.71",
@@ -162591,6 +162776,11 @@
     },
     "TEXT_PROFILE_LIKES_CHA_WI_LIMITED_TRADE_6_MAMMON": {
         "text": "금괴, 보석, 값비싼 와인, 감언이설, 수완 좋은 영업사원, 손 빠른 카드 딜러",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_PROFILE_LIKES_CHA_WI_LIMITED_TWELFTH_6_PERSEPHONE": {
+        "text": "꿈꾸지 않고 자는 것, 고요하고 편안한 환경, 따뜻한 차, 피 냄새",
         "version": "7.5.71",
         "original": true
     },
@@ -165195,7 +165385,7 @@
         "original": true
     },
     "TEXT_ROGUELIKE_COIN_DESC": {
-        "text": "전투 불능이 된 아군을 회복하거나, 광기의 만신전이 종료된 후 열리는 특별한 상점에서 물품을 구매하는데 사용된다.",
+        "text": "전투 불능이 된 아군을 회복하거나, 광기의 만신전 상점에서 물품을 구매하는데 사용된다.",
         "version": "7.5.71",
         "original": true
     },
@@ -165806,6 +165996,11 @@
     },
     "TEXT_ROGUELIKE_EVENT_QUEST_20": {
         "text": "일반 모드 20층 클리어",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_ROGUELIKE_EVENT_QUEST_21": {
+        "text": "[일일] 도전 모드 5층 클리어",
         "version": "7.5.71",
         "original": true
     },
@@ -171500,12 +171695,12 @@
         "original": true
     },
     "TEXT_SKILL_WI_CHOIDEOKPAL_LV2_SUBDESC": {
-        "text": "블록 스킬 사용 시 가장 앞열 적 위치에 5초간 '나때는 말이야'를 발동합니다. (재사용 대기 시간: 6초) 범위 안의 적은 0.2초 당 최덕팔 공격력의 250%만큼 @마법 피해@를 받습니다. '나때는 말이야'의 지속 시간이 종료되면, 범위 내 적에게 공격력의 2000%만큼 @마법 피해@를 입힙니다. 해당 공격은 피해를 대신 받는 효과를 무시합니다.",
+        "text": "2-체인 블록 스킬 사용 시 가장 앞열 적 위치에 5초간 '나때는 말이야'를 발동합니다. (재사용 대기 시간: 6초) 범위 안의 적은 0.2초 당 최덕팔 공격력의 250%만큼 @마법 피해@를 받습니다. '나때는 말이야'의 지속 시간이 종료되면, 범위 내 적에게 공격력의 2000%만큼 @마법 피해@를 입힙니다. 해당 공격은 피해를 대신 받는 효과를 무시합니다.",
         "version": "7.5.71",
         "original": true
     },
     "TEXT_SKILL_WI_CHOIDEOKPAL_LV3_SUBDESC": {
-        "text": "블록 스킬 사용 시 가장 앞열 적 위치에 5초간 '나때는 말이야'를 발동합니다. (재사용 대기 시간: 6초) 범위 안의 적은 0.2초 당 최덕팔 공격력의 500%만큼 @마법 피해@를 받으며, 마법 저항력이 50%만큼 감소합니다. '나때는 말이야'의 지속 시간이 종료되면, 범위 내 적에게 공격력의 6000%만큼 @마법 피해@를 입힙니다. 해당 공격은 피해를 대신 받는 효과를 무시합니다.",
+        "text": "2-체인 블록 스킬 사용 시 가장 앞열 적 위치에 5초간 '나때는 말이야'를 발동합니다. (재사용 대기 시간: 6초) 범위 안의 적은 0.2초 당 최덕팔 공격력의 500%만큼 @마법 피해@를 받으며, 마법 저항력이 50%만큼 감소합니다. '나때는 말이야'의 지속 시간이 종료되면, 범위 내 적에게 공격력의 6000%만큼 @마법 피해@를 입힙니다. 해당 공격은 피해를 대신 받는 효과를 무시합니다.",
         "version": "7.5.71",
         "original": true
     },
@@ -171661,6 +171856,31 @@
     },
     "TEXT_SKILL_WI_NEBULA_SUBNAME": {
         "text": "게네시스",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_SKILL_WI_PERSEPHONE_DESC": {
+        "text": "전방에 1.9초간 '갈망의 가시'를 펼쳐 0.1초마다 범위 안의 적에게 체인 수에 따라 공격력의 [10/15/20]% 만큼 @마법 피해@를 줍니다.",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_SKILL_WI_PERSEPHONE_LV2_SUBDESC": {
+        "text": "흡혈률이 20% 증가합니다.\n'갈망의 가시'에 맞은 적은 5초간 '옭아맨 갈증'에 걸려 치명타 저항력이 30% 감소합니다.",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_SKILL_WI_PERSEPHONE_LV3_SUBDESC": {
+        "text": "흡혈률이 20% 증가합니다.\n'갈망의 가시'에 맞은 적은 5초간 '옭아맨 갈증'에 걸려 치명타 저항력이 30% 감소합니다.\n기절 효과를 받으면 '명계의 여왕'으로 변신합니다.\n명계의 여왕 : 기절 면역 상태가 되고, '옭아맨 갈증'의 치명타 저항력 감소가 70%로 강해지며, 블록 스킬이 '피의 검기'로 바뀝니다.\n피의 검기 : '갈망의 가시'를 펼치고 공격력의 [400/500/600]%만큼 @마법 피해@를 5회 줍니다.",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_SKILL_WI_PERSEPHONE_NAME": {
+        "text": "갈망의 가시",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_SKILL_WI_PERSEPHONE_SUBNAME": {
+        "text": "옭아맨 갈증",
         "version": "7.5.71",
         "original": true
     },
@@ -186776,6 +186996,36 @@
     },
     "TEXT_WEP_LEGEND_ST_TRADE_MAMMON_6_NAME": {
         "text": "성공의 축배",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_WEP_LEGEND_ST_TWELFTH_PERSEPHONE_4_DESC": {
+        "text": "(패시브 강화) '옭아맨 갈증'에 걸린 적이 받는 피해가 20% 증가합니다.",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_WEP_LEGEND_ST_TWELFTH_PERSEPHONE_4_NAME": {
+        "text": "핏빛 기억",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_WEP_LEGEND_ST_TWELFTH_PERSEPHONE_5_DESC": {
+        "text": "(패시브 강화) '옭아맨 갈증'에 걸린 적이 받는 피해가 20% 증가합니다.",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_WEP_LEGEND_ST_TWELFTH_PERSEPHONE_5_NAME": {
+        "text": "핏빛 기억",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_WEP_LEGEND_ST_TWELFTH_PERSEPHONE_6_DESC": {
+        "text": "(패시브 강화) '옭아맨 갈증'에 걸린 적이 받는 피해가 50% 증가합니다.\n(패시브 추가) '명계의 여왕'이 기절 효과를 받을 때마다 '명계의 심판'을 발동합니다.\n명계의 심판 : '갈망의 가시'를 펼치고 공격력의 7750%만큼 마법 피해를 8회 줍니다. 치명타 피해량이 500% 증가하며, 치명타로 적중하면 같은 피해를 5회 더 줍니다.",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_WEP_LEGEND_ST_TWELFTH_PERSEPHONE_6_NAME": {
+        "text": "핏빛 기억",
         "version": "7.5.71",
         "original": true
     },
@@ -394835,7 +395085,7 @@
         "original": true
     },
     "TEXT_DIALOGUES_TUTO_EVENT_ROGUELIKE_2_4_01": {
-        "text": "전투를 승리할 때 +1의\n만신전 포인트를 획득하는 것을 확인했나?",
+        "text": "전투를 승리할 때 +3의\n만신전 포인트를 획득하는 것을 확인했나?",
         "version": "7.5.71",
         "original": true
     },

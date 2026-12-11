@@ -147375,17 +147375,17 @@
         "original": true
     },
     "TEXT_BR_LV13_SISTIMER_DESC1": {
-        "text": "承傷降低（1層疊加）\n使用女神時解除庇佑",
+        "text": "暴擊抵抗增加（1層疊加）\n使用女神時解除庇佑",
         "version": "7.5.71",
         "original": true
     },
     "TEXT_BR_LV13_SISTIMER_DESC2": {
-        "text": "承傷降低（2層疊加）\n使用女神時將降低疊加層數",
+        "text": "暴擊抵抗增加（2層疊加）\n使用女神時將降低疊加層數",
         "version": "7.5.71",
         "original": true
     },
     "TEXT_BR_LV13_SISTIMER_DESC3": {
-        "text": "承傷降低（3層疊加）\n使用女神時將降低疊加層數",
+        "text": "暴擊抵抗增加（3層疊加）\n使用女神時將降低疊加層數",
         "version": "7.5.71",
         "original": true
     },
@@ -147504,6 +147504,36 @@
         "version": "7.5.71",
         "original": true
     },
+    "TEXT_BR_MON_SCARECROW_BLOCKRAIN": {
+        "text": "累積的方塊全部掉落",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_BR_MON_SCARECROW_BLOCKRAIN_NAME": {
+        "text": "掀翻方塊盤",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_BR_MON_SCARECROW_LV13_TARGET": {
+        "text": "被導彈擊中的英雄承受傷害增加",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_BR_MON_SCARECROW_LV13_TARGET_NAME": {
+        "text": "鎖定目標",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_BR_MON_SCARECROW_SPIKEWALL": {
+        "text": "荊棘牆飛過來了",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_BR_MON_SCARECROW_SPIKEWALL_NAME": {
+        "text": "荊棘牆發射",
+        "version": "7.5.71",
+        "original": true
+    },
     "TEXT_BR_MON_WINDWALKER_SHIELD_DESC1": {
         "text": "傷害減少、撞擊英雄破壞",
         "version": "7.5.71",
@@ -147526,6 +147556,11 @@
     },
     "TEXT_BR_ODA_LV13_SKILL7_NAME": {
         "text": "爆發超壓倒性的力量",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_BR_SCARECROW_NAME": {
+        "text": "終章盡頭",
         "version": "7.5.71",
         "original": true
     },
@@ -148030,12 +148065,12 @@
         "original": true
     },
     "TEXT_CERTIFICATE_DAY_CONTINUE": {
-        "text": "連續蒞臨海瑟拉的天數：天",
+        "text": "連續蒞臨海瑟拉的天數：{0}天",
         "version": "7.5.71",
         "original": true
     },
     "TEXT_CERTIFICATE_DAY_FIRST": {
-        "text": "最初踏上海瑟拉的日期：",
+        "text": "最初踏上海瑟拉的日期：{0}",
         "version": "7.5.71",
         "original": true
     },
@@ -150106,6 +150141,41 @@
     },
     "TEXT_CHA_WI_LIMITED_TRADE_6_MAMMON_NAME": {
         "text": "貪婪的形象 馬蒙",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_CHA_WI_LIMITED_TWELFTH_4_PERSEPHONE_DESC": {
+        "text": "初代奧林匹斯議員珀耳塞福涅。她憑藉與生俱來的強大魔力與崇高的品德，受到所有人的尊敬與信賴。某一天，女神克羅諾絲找到她，將一枚用魔鐵製成的戒指託付給她，請她戴上戒指壓制瑪納卡爾的力量。珀耳塞福涅發誓在力量耗盡之日前都會甘願履行義務，戴著戒指陷入了沉睡。",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_CHA_WI_LIMITED_TWELFTH_4_PERSEPHONE_NAME": {
+        "text": "珀耳塞福涅",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_CHA_WI_LIMITED_TWELFTH_4_PERSEPHONE_NAME_BASIC": {
+        "text": "珀耳塞福涅",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_CHA_WI_LIMITED_TWELFTH_5_PERSEPHONE_DESC": {
+        "text": "不知過了多久，從漫長沉睡中醒來的珀耳塞福涅感到一陣灼燒般的口渴與暈眩。「血……」不知何處傳來亡靈的低語。循著低語而去，那裡有一灘血泊。血腥味掠過鼻尖，她不禁戰慄。或許是與戒指相伴太久，珀耳塞福涅早已被戒指的瘋狂所吞噬。她開始不顧一切地吸食血泊中的血水。最終墮落的珀耳塞福涅渴望得到更多的鮮血與魔力。為了得到能容納這一切的不朽肉體，她走向了瑪納卡爾之塔。",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_CHA_WI_LIMITED_TWELFTH_5_PERSEPHONE_NAME": {
+        "text": "隱士女王珀耳塞福涅",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_CHA_WI_LIMITED_TWELFTH_6_PERSEPHONE_DESC": {
+        "text": "企圖與瑪納卡爾融合以獲得不朽肉體的珀耳塞福涅，最終屈服於羅曼議員們的意志而倒下。戒指被摧毀，她終於擺脫了瘋狂，但她早已犯下太多殺戮，想要挽回為時已晚。珀耳塞福涅決定不再逃避自己犯下的罪。無論要花多少時間，她都要活下去，償還所有的罪孽。珀耳塞福涅下定決心用餘生來贖罪，踏上了迎向苦難的旅程。",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_CHA_WI_LIMITED_TWELFTH_6_PERSEPHONE_NAME": {
+        "text": "贖罪的朝聖者珀耳塞福涅",
         "version": "7.5.71",
         "original": true
     },
@@ -153539,6 +153609,11 @@
         "version": "7.5.71",
         "original": true
     },
+    "TEXT_ERROR_PLATFORM_LOGIN": {
+        "text": "無法獲取商品資訊。請於下載遊戲的應用程式商城確認帳號是否正常完成綁定後，再次啟動遊戲。",
+        "version": "7.5.71",
+        "original": true
+    },
     "TEXT_ERROR_QUEST_NOADS": {
         "text": "廣告功能未啟動，無法使用。",
         "version": "7.5.71",
@@ -155414,6 +155489,21 @@
         "version": "7.5.71",
         "original": true
     },
+    "TEXT_GACHA_SPEECH_CHA_WI_LIMITED_TWELFTH_4_PERSEPHONE": {
+        "text": "……我發誓\n成為這枚血色戒指的主人。",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_GACHA_SPEECH_CHA_WI_LIMITED_TWELFTH_5_PERSEPHONE": {
+        "text": "– –  – – –  · – ·  ·...\n– · · ·  · – · ·  – – –  – – –  – · ·",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_GACHA_SPEECH_CHA_WI_LIMITED_TWELFTH_6_PERSEPHONE": {
+        "text": "我……我到底做了什麼……\n我究竟做了什麼？",
+        "version": "7.5.71",
+        "original": true
+    },
     "TEXT_GACHA_SPEECH_CHA_WI_UNIQUE_4_PRYDWEN": {
         "text": "喵喵喵……一閃一閃亮晶晶……太美了喵……",
         "version": "7.5.71",
@@ -156555,7 +156645,7 @@
         "original": true
     },
     "TEXT_HELP_EVENT_ROGUELIKE_01_DESC": {
-        "text": "1.瘋狂萬神殿共進行14天，活動結束後給予7天獎勵期間。獎勵期間，只能使用商店及獲得獎勵。\n2.瘋狂萬神殿分為[普通模式]和[挑戰模式]。在挑戰模式下，獎勵獲得數量增加。\n      - 普通模式：從最初進入活動開始到通過前20關，每次通關時，選擇應用於我方的BUFF。\n      - 挑戰模式：通關前20關後，將自動進入挑戰模式。每次通關時，選擇應用於我方的BUFF/DEBUFF。\n3.進入瘋狂萬神殿第1關時，對應的隊伍將被固定，之後在重設之前隊伍不可更改。\n4.在關卡戰鬥中死亡的勇士在下一關將不可用。但可使用“萬神殿金幣”復活死亡的勇士。\n5.每次通關時，都可獲得“萬神殿金幣”和“萬神殿積分”。“萬神殿金幣”用於商店財貨和勇士復活，“萬神殿積分”可按類別實現等級提升。\n6.瘋狂萬神殿勇士以萬神殿專用等級表示，0級標準具有60LV、麵包MAX、果實MAX、超越武器Stat的能力值。按類別提升等級時，相應類別勇士的能力值會提升一定數值。該等級僅適用于瘋狂萬神殿。\n7.瘋狂萬神殿共20關，重複進行。關卡進行中隊伍全軍覆沒，或者按大廳中“從頭開始”按鈕，或者要通關20關時，進行中的關卡將重設為第1層。關卡重設時，截至目前獲得的BUFF/DEBUFF和固定隊伍將一同被重設。",
+        "text": "1.瘋狂萬神殿共進行28天，活動結束後給予7天獎勵期間。獎勵期間，只能使用商店及獲得獎勵。\n2.瘋狂萬神殿分為[普通模式]和[挑戰模式]。在挑戰模式下，獎勵獲得數量增加。\n      - 普通模式：從最初進入活動開始到通過前20關，每次通關時，選擇應用於我方的BUFF。\n      - 挑戰模式：通關前20關後，將自動進入挑戰模式。每次通關時，選擇應用於我方的BUFF/DEBUFF。\n3.進入瘋狂萬神殿第1關時，對應的隊伍將被固定，之後在重設之前隊伍不可更改。\n4.在關卡戰鬥中死亡的勇士在下一關將不可用。但可使用“萬神殿金幣”復活死亡的勇士。\n5.每次通關時，都可獲得“萬神殿金幣”和“萬神殿積分”。“萬神殿金幣”用於商店財貨和勇士復活，“萬神殿積分”可按類別實現等級提升。\n6.瘋狂萬神殿勇士以萬神殿專用等級表示，0級標準具有60LV、麵包MAX、果實MAX、超凡武器Stat的能力值。按類別提升等級時，相應類別勇士的能力值會提升一定數值。該等級僅適用於瘋狂萬神殿。\n7.瘋狂萬神殿共20關，重複進行。關卡進行中隊伍全軍覆沒，或者按大廳中“從頭開始”按鈕，或者要通關20關時，進行中的關卡將重設為第1層。關卡重設時，截至目前獲得的BUFF/DEBUFF和固定隊伍將一同被重設。",
         "version": "7.5.71",
         "original": true
     },
@@ -159449,6 +159539,76 @@
         "version": "7.5.71",
         "original": true
     },
+    "TEXT_INTERACTION_EASTER_EGG_1260_1": {
+        "text": "我記憶中的議會，可沒有這般喧鬧。",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_INTERACTION_EASTER_EGG_1260_2": {
+        "text": "那時候還沒有阿基里斯吧。真羨慕。",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_INTERACTION_EASTER_EGG_1261_1": {
+        "text": "有什麼事就馬上叫我。我會閃電般趕到。",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_INTERACTION_EASTER_EGG_1261_2": {
+        "text": "好的！請放心，宙斯大人。我會保護好珀耳塞福涅大人的！",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_INTERACTION_EASTER_EGG_1261_3": {
+        "text": "他的意思，恐怕不是要妳保護我。",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_INTERACTION_EASTER_EGG_1262_1": {
+        "text": "那位吵鬧的人也要同行嗎。",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_INTERACTION_EASTER_EGG_1262_2": {
+        "text": "這是雅典娜大人的命令。我耳朵也痛，請忍一忍吧。",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_INTERACTION_EASTER_EGG_1262_3": {
+        "text": "那邊兩個，給我安靜點！害本大爺沒法專心護衛了！",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_INTERACTION_EASTER_EGG_1263_1": {
+        "text": "是鳶尾花。姐姐從前最喜歡的花。",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_INTERACTION_EASTER_EGG_1263_2": {
+        "text": "這個名字，我會記住的。",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_INTERACTION_EASTER_EGG_1264_1": {
+        "text": "您每日鍛鍊，從不間斷啊。",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_INTERACTION_EASTER_EGG_1264_2": {
+        "text": "一旦間斷，就會想起往事。",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_INTERACTION_EASTER_EGG_1265_1": {
+        "text": "我父親最後說了什麼？",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_INTERACTION_EASTER_EGG_1265_2": {
+        "text": "…",
+        "version": "7.5.71",
+        "original": true
+    },
     "TEXT_INTERACTION_EASTER_EGG_963_1": {
         "text": "咚~咚咚咚咚~",
         "version": "7.5.71",
@@ -160804,6 +160964,16 @@
         "version": "7.5.71",
         "original": true
     },
+    "TEXT_MONUMENT_BOSSRUSH_CHAPTER_13_DESC": {
+        "text": "大師級稻草人擬真公仔",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_MONUMENT_BOSSRUSH_CHAPTER_13_NAME": {
+        "text": "大師級稻草人公仔",
+        "version": "7.5.71",
+        "original": true
+    },
     "TEXT_MONUMENT_BOSSSOULRUSHEVENT_ANESIDORA_DESC": {
         "text": "肖像畫中的安妮斯朵拉懷抱著年幼的混沌的啟示之路。這究竟是經過某人的幻想而繪製成的畫作，還是真實發生過的事實，對此我們不得而知。",
         "version": "7.5.71",
@@ -161994,6 +162164,11 @@
         "version": "7.5.71",
         "original": true
     },
+    "TEXT_PROFILE_ETC_CHA_WI_LIMITED_TWELFTH_6_PERSEPHONE": {
+        "text": "自從接受瑪納卡爾的魔力後，或許是那股力量的緣故，她停止了衰老，以年輕女性的身體度過了近百年。從瑪納卡爾的力量中解脫後，她照鏡子時第一次看到自己頭上長出的白髮，忍不住露出了微笑。\n\n由於對被瑪納卡爾侵蝕時犯下的惡行懷有罪惡感，她一直努力斷絕與瑪納卡爾相關的習性和行為。然而聞到血腥味時，她依然會心情變好或怒氣平息，因此始終無法徹底戒除這一習性。她對這樣的自己感到厭煩，卻又無法擺脫那份快感，因而深感自責。",
+        "version": "7.5.71",
+        "original": true
+    },
     "TEXT_PROFILE_ETC_CHA_WI_UNIQUE_6_PRYDWEN": {
         "text": "在製造爆發時，她看似只是在隨意亂扔炸彈，但出人意料的是，她每一次都會依據自己的標準，透過非常細緻且精密的計算來調節炸彈的威力。如此一絲不苟的性格同樣也體現在廚藝上，經過恰到好處的火候精心烤制出的隋式雞肉串甚至比本地的美食店更加美味。但可惜普瑞文身邊沒有能夠共進美食的同事，所以常常一個人獨自享用美味。",
         "version": "7.5.71",
@@ -162191,6 +162366,11 @@
     },
     "TEXT_PROFILE_HATES_CHA_WI_LIMITED_TRADE_6_MAMMON": {
         "text": "動物同好會，臟兮兮，節約，蟑螂，自己的本名",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_PROFILE_HATES_CHA_WI_LIMITED_TWELFTH_6_PERSEPHONE": {
+        "text": "無休止重複的亡靈之聲、耳鳴、再次被瑪納卡爾侵蝕的夢、從夢中醒來面對現實時感到的不安與罪惡感",
         "version": "7.5.71",
         "original": true
     },
@@ -162394,6 +162574,11 @@
         "version": "7.5.71",
         "original": true
     },
+    "TEXT_PROFILE_HOBBY_CHA_WI_LIMITED_TWELFTH_6_PERSEPHONE": {
+        "text": "在潛意識中化身為任何事物",
+        "version": "7.5.71",
+        "original": true
+    },
     "TEXT_PROFILE_HOBBY_CHA_WI_UNIQUE_6_PRYDWEN": {
         "text": "計算自製特製炸彈的威力",
         "version": "7.5.71",
@@ -162591,6 +162776,11 @@
     },
     "TEXT_PROFILE_LIKES_CHA_WI_LIMITED_TRADE_6_MAMMON": {
         "text": "金條、鑽石、昂貴的葡萄酒、甜言蜜語、手腕好的營業員、手快的信用卡經銷商",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_PROFILE_LIKES_CHA_WI_LIMITED_TWELFTH_6_PERSEPHONE": {
+        "text": "無夢的睡眠、安靜舒適的環境、熱茶、血腥味",
         "version": "7.5.71",
         "original": true
     },
@@ -165195,7 +165385,7 @@
         "original": true
     },
     "TEXT_ROGUELIKE_COIN_DESC": {
-        "text": "用於恢復失去戰鬥能力的我方，或用於瘋狂萬神殿結束後在開放的特殊商店購買物品。",
+        "text": "用於恢復失去戰鬥能力的我方，或用於在瘋狂萬神殿商店購買物品。",
         "version": "7.5.71",
         "original": true
     },
@@ -165806,6 +165996,11 @@
     },
     "TEXT_ROGUELIKE_EVENT_QUEST_20": {
         "text": "普通模式通關20層",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_ROGUELIKE_EVENT_QUEST_21": {
+        "text": "[每日] 挑戰模式通關5層",
         "version": "7.5.71",
         "original": true
     },
@@ -171500,12 +171695,12 @@
         "original": true
     },
     "TEXT_SKILL_WI_CHOIDEOKPAL_LV2_SUBDESC": {
-        "text": "使用方塊技能時，向最前排的敵方發動持續5秒的\"曾幾何時\"。(冷卻時間: 6秒)範圍內的敵方每0.2秒內受到崔德八攻擊力250%等值的魔法傷害。\"曾幾何時\"持續時間結束後，向範圍內的敵方造成攻擊力2000%等值的魔法傷害。該攻擊將無視代替承受傷害的效果。",
+        "text": "使用2連鎖方塊技能時，向最前排的敵方發動持續5秒的\"曾幾何時\"。(冷卻時間: 6秒)範圍內的敵方每0.2秒內受到崔德八攻擊力250%等值的魔法傷害。\"曾幾何時\"持續時間結束後，向範圍內的敵方造成攻擊力2000%等值的魔法傷害。該攻擊將無視代替承受傷害的效果。",
         "version": "7.5.71",
         "original": true
     },
     "TEXT_SKILL_WI_CHOIDEOKPAL_LV3_SUBDESC": {
-        "text": "使用方塊技能時，向最前排的敵方發動持續5秒的\"曾幾何時\"。(冷卻時間：6秒)範圍內的敵方每0.2秒內受到崔德八攻擊力500%等值的魔法傷害，並降低其50%魔法抵抗力。\"曾幾何時\"持續時間結束後，向範圍內的敵方造成攻擊力6000%等值的魔法傷害。該攻擊將無視代替承受傷害的效果。",
+        "text": "使用2連鎖方塊技能時，向最前排的敵方發動持續5秒的\"曾幾何時\"。(冷卻時間：6秒)範圍內的敵方每0.2秒內受到崔德八攻擊力500%等值的魔法傷害，並降低其50%魔法抵抗力。\"曾幾何時\"持續時間結束後，向範圍內的敵方造成攻擊力6000%等值的魔法傷害。該攻擊將無視代替承受傷害的效果。",
         "version": "7.5.71",
         "original": true
     },
@@ -171661,6 +171856,31 @@
     },
     "TEXT_SKILL_WI_NEBULA_SUBNAME": {
         "text": "起源",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_SKILL_WI_PERSEPHONE_DESC": {
+        "text": "在前方展開“渴望之刺”，持續1.9秒，依照連鎖方塊數量每0.1秒對範圍內的敵人造成攻擊力[10/15/20]%等值的@魔法傷害@。",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_SKILL_WI_PERSEPHONE_LV2_SUBDESC": {
+        "text": "吸血率增加20%。\n被“渴望之刺”擊中的敵人陷入持續5秒的“纏縛之渴”，暴擊抵抗力減少30%。",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_SKILL_WI_PERSEPHONE_LV3_SUBDESC": {
+        "text": "吸血率增加20%。\n被“渴望之刺”擊中的敵人陷入持續5秒的“纏縛之渴”，暴擊抵抗力減少30%。\n受到暈眩效果時，變身為“冥界女王”。\n冥界女王：進入免疫暈眩狀態，“纏縛之渴”的暴擊抵抗力減少效果提高至70%，方塊技能變更為“鮮血劍氣”。\n鮮血劍氣：展開“渴望之刺”，造成5次攻擊力[400/500/600]%等值的@魔法傷害@。",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_SKILL_WI_PERSEPHONE_NAME": {
+        "text": "渴望之刺",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_SKILL_WI_PERSEPHONE_SUBNAME": {
+        "text": "纏縛之渴",
         "version": "7.5.71",
         "original": true
     },
@@ -186776,6 +186996,36 @@
     },
     "TEXT_WEP_LEGEND_ST_TRADE_MAMMON_6_NAME": {
         "text": "成功的乾杯",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_WEP_LEGEND_ST_TWELFTH_PERSEPHONE_4_DESC": {
+        "text": "（被動強化）陷入“纏縛之渴”的敵人受到的傷害增加20%。",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_WEP_LEGEND_ST_TWELFTH_PERSEPHONE_4_NAME": {
+        "text": "血色記憶",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_WEP_LEGEND_ST_TWELFTH_PERSEPHONE_5_DESC": {
+        "text": "（被動強化）陷入“纏縛之渴”的敵人受到的傷害增加20%。",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_WEP_LEGEND_ST_TWELFTH_PERSEPHONE_5_NAME": {
+        "text": "血色記憶",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_WEP_LEGEND_ST_TWELFTH_PERSEPHONE_6_DESC": {
+        "text": "（被動強化）陷入“纏縛之渴”的敵人受到的傷害增加50%。\n（被動追加）“冥界女王”每次受到暈眩效果時，發動“冥界審判”。\n冥界審判：展開“渴望之刺”，造成8次攻擊力7750%等值的魔法傷害。暴擊傷害增加500%，暴擊命中時再造成5次相同傷害。",
+        "version": "7.5.71",
+        "original": true
+    },
+    "TEXT_WEP_LEGEND_ST_TWELFTH_PERSEPHONE_6_NAME": {
+        "text": "血色記憶",
         "version": "7.5.71",
         "original": true
     },
@@ -394835,7 +395085,7 @@
         "original": true
     },
     "TEXT_DIALOGUES_TUTO_EVENT_ROGUELIKE_2_4_01": {
-        "text": "戰鬥勝利時獲得+1的\n萬神殿積分您查看了嗎？",
+        "text": "戰鬥勝利時獲得+3的\n萬神殿積分您查看了嗎？",
         "version": "7.5.71",
         "original": true
     },
